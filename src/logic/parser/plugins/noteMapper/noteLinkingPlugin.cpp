@@ -121,7 +121,7 @@ bool NoteLinkingParser::check(MD::Line &line,
                             }
 
                             auto link = QSharedPointer<MD::Link>::create();
-                            link->setStartColumn(st.m_pos);
+                            link->setStartColumn(st.pos());
                             link->setStartLine(line.lineNumber());
                             link->setEndColumn(line.position() - 1);
                             link->setEndLine(line.lineNumber());

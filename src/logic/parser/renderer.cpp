@@ -21,23 +21,23 @@ void Renderer::openStyle(const typename MD::ItemWithOpts::Styles &styles)
         const long long int opts = s.style();
         switch (opts) {
         case MD::TextOption::BoldText: {
-            m_html.push_back(QStringLiteral("<strong>"));
+            html().push_back(QStringLiteral("<strong>"));
             break;
         }
 
         case MD::TextOption::ItalicText: {
-            m_html.push_back(QStringLiteral("<em>"));
+            html().push_back(QStringLiteral("<em>"));
             break;
         }
 
         case MD::TextOption::StrikethroughText: {
-            m_html.push_back(QStringLiteral("<del>"));
+            html().push_back(QStringLiteral("<del>"));
             break;
         }
 
         default:
             if (m_extendedSyntaxMap.contains(opts)) {
-                m_html.push_back(m_extendedSyntaxMap[opts].first);
+                html().push_back(m_extendedSyntaxMap[opts].first);
                 break;
             }
         }
@@ -50,23 +50,23 @@ void Renderer::closeStyle(const typename MD::ItemWithOpts::Styles &styles)
         const long long int opts = s.style();
         switch (opts) {
         case MD::TextOption::BoldText: {
-            m_html.push_back(QStringLiteral("</strong>"));
+            html().push_back(QStringLiteral("</strong>"));
             break;
         }
 
         case MD::TextOption::ItalicText: {
-            m_html.push_back(QStringLiteral("</em>"));
+            html().push_back(QStringLiteral("</em>"));
             break;
         }
 
         case MD::TextOption::StrikethroughText: {
-            m_html.push_back(QStringLiteral("</del>"));
+            html().push_back(QStringLiteral("</del>"));
             break;
         }
 
         default:
             if (m_extendedSyntaxMap.contains(opts)) {
-                m_html.push_back(m_extendedSyntaxMap[opts].second);
+                html().push_back(m_extendedSyntaxMap[opts].second);
                 break;
             }
         }
@@ -79,20 +79,20 @@ void Renderer::onHeading(
     //! Heading tag.
     const QString &ht)
 {
-    if (!m_justCollectFootnoteRefs) {
-        m_html.push_back(QStringLiteral("<"));
-        m_html.push_back(ht);
-        m_html.push_back(headingIdToHtml(h));
-        m_html.push_back(QStringLiteral(">"));
+    if (!justCollectFootnoteRefs()) {
+        html().push_back(QStringLiteral("<"));
+        html().push_back(ht);
+        html().push_back(headingIdToHtml(h));
+        html().push_back(QStringLiteral(">"));
     }
 
     if (h->text().get())
         onParagraph(h->text().get(), false);
 
-    if (!m_justCollectFootnoteRefs) {
-        m_html.push_back(QStringLiteral("</"));
-        m_html.push_back(ht);
-        m_html.push_back(QStringLiteral(">"));
+    if (!justCollectFootnoteRefs()) {
+        html().push_back(QStringLiteral("</"));
+        html().push_back(ht);
+        html().push_back(QStringLiteral(">"));
     }
 }
 
@@ -112,7 +112,7 @@ void Renderer::onLink(MD::Link *l)
 
 void Renderer::onImage(MD::Image *i)
 {
-    if (!m_justCollectFootnoteRefs) {
+    if (!justCollectFootnoteRefs()) {
         QString url = i->url();
         if (url.startsWith(QStringLiteral("./"))) {
             url = m_noteDir + url.mid(1);
@@ -126,7 +126,7 @@ void Renderer::onImage(MD::Image *i)
 
         openStyle(i->openStyles());
 
-        m_html.push_back(image(url, i->text()));
+        html().push_back(image(url, i->text()));
 
         closeStyle(i->closeStyles());
     }
@@ -138,21 +138,21 @@ void Renderer::onListItem(MD::ListItem *i, bool first, bool skipOpeningWrap, MD:
     const bool isChecked = i->isChecked();
     const int startNum = i->listType() == MD::ListItem::Ordered && first ? i->startNumber() : -1;
 
-    if (!m_justCollectFootnoteRefs) {
-        m_html.push_back(openListItem(hasTask, isChecked, startNum));
+    if (!justCollectFootnoteRefs()) {
+        html().push_back(openListItem(hasTask, isChecked, startNum));
     }
 
     // Add the text
     Visitor::onListItem(i, first, skipOpeningWrap, looseness);
 
-    if (!m_justCollectFootnoteRefs) {
-        m_html.push_back(closeListItem(hasTask));
+    if (!justCollectFootnoteRefs()) {
+        html().push_back(closeListItem(hasTask));
     }
 }
 
 void Renderer::onCode(MD::Code *c)
 {
-    if (!m_justCollectFootnoteRefs) {
+    if (!justCollectFootnoteRefs()) {
         static const QString pumlStr = QStringLiteral("puml");
         static const QString plantUMLStr = QStringLiteral("plantuml");
 
@@ -172,7 +172,7 @@ void Renderer::onCode(MD::Code *c)
             returnValue = Renderer::code(code);
         }
 
-        m_html.push_back(returnValue);
+        html().push_back(returnValue);
     }
 }
 
@@ -196,13 +196,13 @@ void Renderer::onUserDefined(MD::Item *item)
 // Custom
 void Renderer::onEmoji(EmojiPlugin::EmojiItem *e)
 {
-    if (!m_justCollectFootnoteRefs) {
+    if (!justCollectFootnoteRefs()) {
         openStyle(e->openStyles());
         const QString emoji = e->emoji();
-        m_html.push_back(QStringLiteral("<a href=\"copy:") + emoji);
-        m_html.push_back(QStringLiteral("\" style=\"text-decoration:none\">"));
-        m_html.push_back(emoji);
-        m_html.push_back(QStringLiteral("</a>"));
+        html().push_back(QStringLiteral("<a href=\"copy:") + emoji);
+        html().push_back(QStringLiteral("\" style=\"text-decoration:none\">"));
+        html().push_back(emoji);
+        html().push_back(QStringLiteral("</a>"));
         closeStyle(e->closeStyles());
     }
 }

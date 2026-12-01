@@ -248,16 +248,16 @@ bool EmojiParser::check(MD::Line &line,
 
                 auto emojiItem = QSharedPointer<EmojiItem>::create();
                 const auto endPos = line.position() - 1;
-                emojiItem->applyPositions({st.m_pos, line.lineNumber(), endPos, line.lineNumber()});
-                emojiItem->setStartDelim({st.m_pos, line.lineNumber(), st.m_pos, line.lineNumber()});
+                emojiItem->applyPositions({st.pos(), line.lineNumber(), endPos, line.lineNumber()});
+                emojiItem->setStartDelim({st.pos(), line.lineNumber(), st.pos(), line.lineNumber()});
                 emojiItem->setEndDelim({endPos, line.lineNumber(), endPos, line.lineNumber()});
                 emojiItem->setEmoji(uniEmoji);
 
-                const long long int nameStart = st.m_pos + 1;
-                const long long int nameEnd = toneStartState.m_pos - 2;
+                const long long int nameStart = st.pos() + 1;
+                const long long int nameEnd = toneStartState.pos() - 2;
                 emojiItem->setEmojiNamePos({nameStart, emojiItem->startLine(), nameEnd, emojiItem->endLine()});
 
-                const long long int optionsStart = variantFound || (toneGiven && defaultToneGiven) ? toneStartState.m_pos - 1 : nameStart;
+                const long long int optionsStart = variantFound || (toneGiven && defaultToneGiven) ? toneStartState.pos() - 1 : nameStart;
                 const long long int optionsEnd = variantFound || (toneGiven && defaultToneGiven) ? line.position() - 2 : nameEnd;
                 emojiItem->setOptionsPos({optionsStart, emojiItem->startLine(), optionsEnd, emojiItem->endLine()});
 
