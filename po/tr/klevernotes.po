@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: klevernotes\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-08 00:44+0000\n"
-"PO-Revision-Date: 2026-11-23 18:14+0300\n"
+"PO-Revision-Date: 2026-12-05 20:54+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -964,7 +964,7 @@ msgstr "Kozmetik Eklentiler"
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "Enable code syntax highlighting"
-msgstr "Kod sözdizimi vurgulamasını etkinleştir"
+msgstr "Kod söz dizimi vurgulamasını etkinleştir"
 
 #: contents/ui/settings/PluginsTab.qml:81
 #, kde-format
@@ -996,7 +996,7 @@ msgctxt ""
 "@description:checkbox, will be followed by the corresponding syntax, spacing "
 "between the end of the sentence and the syntax is already there"
 msgid "Quickly write emoji using the following syntax"
-msgstr "Aşağıdaki sözdizimi kullanarak tez emojiler girin"
+msgstr "Aşağıdaki söz dizimini kullanarak tez emojiler girin"
 
 #: contents/ui/settings/PluginsTab.qml:151
 #, kde-format
@@ -1061,8 +1061,8 @@ msgid ""
 "The emoji dialog insert the 'quick emoji' syntax instead of the actual emoji "
 "inside the text."
 msgstr ""
-"Emoji iletişim kutusu, metnin içindeki gerçek emoji yerine “tez emoji” "
-"sözdizimi ekler."
+"Emoji iletişim kutusu, metnin içindeki gerçek emoji yerine “tez emoji” söz "
+"dizimini ekler."
 
 #: contents/ui/settings/TabBar.qml:13
 #, kde-format
@@ -1383,7 +1383,7 @@ msgstr "Kopyalandı!"
 #, kde-format
 msgctxt "@title, cheat sheet section"
 msgid "Basic syntax"
-msgstr "Temel Sözdizim"
+msgstr "Temel Söz Dizimi"
 
 #: contents/ui/textEditor/CheatSheet.qml:52
 #, kde-format
@@ -1508,7 +1508,7 @@ msgstr "Görsel"
 #, kde-format
 msgctxt "@title, cheat sheet section"
 msgid "Extended syntax"
-msgstr "Genişletilmiş Sözdizim"
+msgstr "Genişletilmiş Söz Dizimi"
 
 #: contents/ui/textEditor/CheatSheet.qml:123
 #, kde-format
