@@ -61,7 +61,9 @@ void NoteTreeModel::initModel(bool convert)
 
 void NoteTreeModel::saveMetaData()
 {
-    m_rootItem->saveMetaData();
+    if (m_rootItem) {
+        m_rootItem->saveMetaData();
+    }
 }
 
 QModelIndex NoteTreeModel::index(int row, int column, const QModelIndex &parent) const
