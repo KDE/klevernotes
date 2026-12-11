@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: klevernotes\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-07-08 00:44+0000\n"
+"POT-Creation-Date: 2026-12-11 01:05+0000\n"
 "PO-Revision-Date: 2025-03-22 22:36+0100\n"
 "Last-Translator: Oliver Kellogg <olivermkellogg@gmail.com>\n"
 "Language-Team: Esperanto <kde-i18n-doc@kde.org>\n"
@@ -1877,48 +1877,48 @@ msgstr "Propra"
 msgid "An error occurred while trying to copy this PDF."
 msgstr "Okazis eraro dum provado kopii ĉi tiun pdf."
 
-#: logic/treeview/oldModelConverter.cpp:65 logic/treeview/treeModel.cpp:480
+#: logic/treeview/oldModelConverter.cpp:65 logic/treeview/treeModel.cpp:482
 #, kde-format
 msgctxt "Main folder name, where all the notes will be stored by default"
 msgid "Notes"
 msgstr "Notoj"
 
-#: logic/treeview/treeModel.cpp:201
+#: logic/treeview/treeModel.cpp:203
 #, kde-format
 msgid "An error occurred while trying to remove this item."
 msgstr "Okazis eraro dum provado forigi ĉi tiun eron."
 
-#: logic/treeview/treeModel.cpp:267
+#: logic/treeview/treeModel.cpp:269
 #, kde-format
 msgid "An error occurred while trying to move this item."
 msgstr "Eraro okazis provante movi ĉi tiun eron."
 
-#: logic/treeview/treeModel.cpp:371
+#: logic/treeview/treeModel.cpp:373
 #, kde-format
 msgid "An error occurred while trying to rename this item."
 msgstr "Okazis eraro dum provado renomi ĉi tiun eron."
 
-#: logic/treeview/treeModel.cpp:457
+#: logic/treeview/treeModel.cpp:459
 #, kde-format
 msgid "An error occurred while trying to create the note."
 msgstr "Okazis eraro dum provo krei la noton."
 
-#: logic/treeview/treeModel.cpp:469
+#: logic/treeview/treeModel.cpp:471
 #, kde-format
 msgid "An error occurred while trying to create this folder."
 msgstr "Okazis eraro dum provo krei ĉi tiun dosierujon."
 
-#: logic/treeview/treeModel.cpp:477
+#: logic/treeview/treeModel.cpp:479
 #, kde-format
 msgid "An error occurred while trying to create the storage."
 msgstr "Okazis eraro dum provo krei la konservadon."
 
-#: logic/treeview/treeModel.cpp:478
+#: logic/treeview/treeModel.cpp:480
 #, kde-format
 msgid "An error occurred while trying to create the demo note."
 msgstr "Okazis eraro dum provo krei la demo-noton."
 
-#: logic/treeview/treeModel.cpp:490
+#: logic/treeview/treeModel.cpp:492
 #, kde-format
 msgctxt "The name for a demo note"
 msgid "Demo"

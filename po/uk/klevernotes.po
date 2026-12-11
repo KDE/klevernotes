@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: klevernotes\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-07-08 00:44+0000\n"
+"POT-Creation-Date: 2026-12-11 01:05+0000\n"
 "PO-Revision-Date: 2026-02-11 11:17+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -1813,48 +1813,48 @@ msgstr "Нетипові"
 msgid "An error occurred while trying to copy this PDF."
 msgstr "Сталася помилка під час спроби скопіювати цей PDF."
 
-#: logic/treeview/oldModelConverter.cpp:65 logic/treeview/treeModel.cpp:480
+#: logic/treeview/oldModelConverter.cpp:65 logic/treeview/treeModel.cpp:482
 #, kde-format
 msgctxt "Main folder name, where all the notes will be stored by default"
 msgid "Notes"
 msgstr "Нотатки"
 
-#: logic/treeview/treeModel.cpp:201
+#: logic/treeview/treeModel.cpp:203
 #, kde-format
 msgid "An error occurred while trying to remove this item."
 msgstr "Сталася помилка під час вилучення цього запису."
 
-#: logic/treeview/treeModel.cpp:267
+#: logic/treeview/treeModel.cpp:269
 #, kde-format
 msgid "An error occurred while trying to move this item."
 msgstr "Сталася помилка під час пересування цього запису."
 
-#: logic/treeview/treeModel.cpp:371
+#: logic/treeview/treeModel.cpp:373
 #, kde-format
 msgid "An error occurred while trying to rename this item."
 msgstr "Сталася помилка під час перейменування цього запису."
 
-#: logic/treeview/treeModel.cpp:457
+#: logic/treeview/treeModel.cpp:459
 #, kde-format
 msgid "An error occurred while trying to create the note."
 msgstr "Сталася помилка під час створення нотатки."
 
-#: logic/treeview/treeModel.cpp:469
+#: logic/treeview/treeModel.cpp:471
 #, kde-format
 msgid "An error occurred while trying to create this folder."
 msgstr "Сталася помилка під час створення цієї теки."
 
-#: logic/treeview/treeModel.cpp:477
+#: logic/treeview/treeModel.cpp:479
 #, kde-format
 msgid "An error occurred while trying to create the storage."
 msgstr "Сталася помилка під час створення сховища."
 
-#: logic/treeview/treeModel.cpp:478
+#: logic/treeview/treeModel.cpp:480
 #, kde-format
 msgid "An error occurred while trying to create the demo note."
 msgstr "Сталася помилка під час створення демонстраційної нотатки."
 
-#: logic/treeview/treeModel.cpp:490
+#: logic/treeview/treeModel.cpp:492
 #, kde-format
 msgctxt "The name for a demo note"
 msgid "Demo"

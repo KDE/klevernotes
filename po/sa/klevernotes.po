@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: klevernotes\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-07-08 00:44+0000\n"
+"POT-Creation-Date: 2026-12-11 01:05+0000\n"
 "PO-Revision-Date: 2024-12-24 20:39+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -1898,7 +1898,7 @@ msgstr "आचारः"
 msgid "An error occurred while trying to copy this PDF."
 msgstr "अस्य pdf इत्यस्य प्रतिलिपिं कर्तुं प्रयतमाने त्रुटिः अभवत् ।"
 
-#: logic/treeview/oldModelConverter.cpp:65 logic/treeview/treeModel.cpp:480
+#: logic/treeview/oldModelConverter.cpp:65 logic/treeview/treeModel.cpp:482
 #, fuzzy, kde-format
 #| msgctxt "@label:button, as in 'A note'"
 #| msgid "Note"
@@ -1906,43 +1906,43 @@ msgctxt "Main folder name, where all the notes will be stored by default"
 msgid "Notes"
 msgstr "टीका"
 
-#: logic/treeview/treeModel.cpp:201
+#: logic/treeview/treeModel.cpp:203
 #, kde-format
 msgid "An error occurred while trying to remove this item."
 msgstr "एतत् द्रव्यं निष्कासयितुं प्रयतमाने त्रुटिः अभवत् ।"
 
-#: logic/treeview/treeModel.cpp:267
+#: logic/treeview/treeModel.cpp:269
 #, kde-format
 msgid "An error occurred while trying to move this item."
 msgstr "एतत् द्रव्यं चालयितुं प्रयतमाने त्रुटिः अभवत् ।"
 
-#: logic/treeview/treeModel.cpp:371
+#: logic/treeview/treeModel.cpp:373
 #, kde-format
 msgid "An error occurred while trying to rename this item."
 msgstr "अस्य द्रव्यस्य नामकरणं कर्तुं प्रयतमाने त्रुटिः अभवत् ।"
 
-#: logic/treeview/treeModel.cpp:457
+#: logic/treeview/treeModel.cpp:459
 #, kde-format
 msgid "An error occurred while trying to create the note."
 msgstr "टिप्पणीं निर्मातुं प्रयतमाने त्रुटिः अभवत् ।"
 
-#: logic/treeview/treeModel.cpp:469
+#: logic/treeview/treeModel.cpp:471
 #, fuzzy, kde-format
 #| msgid "An error occurred while trying to create this item."
 msgid "An error occurred while trying to create this folder."
 msgstr "एतत् द्रव्यं निर्मातुं प्रयतमाने त्रुटिः अभवत् ।"
 
-#: logic/treeview/treeModel.cpp:477
+#: logic/treeview/treeModel.cpp:479
 #, kde-format
 msgid "An error occurred while trying to create the storage."
 msgstr "भण्डारं निर्मातुं प्रयतमाने त्रुटिः अभवत् ।"
 
-#: logic/treeview/treeModel.cpp:478
+#: logic/treeview/treeModel.cpp:480
 #, kde-format
 msgid "An error occurred while trying to create the demo note."
 msgstr "डेमो नोट् निर्मातुं प्रयतमाने त्रुटिः अभवत् ।"
 
-#: logic/treeview/treeModel.cpp:490
+#: logic/treeview/treeModel.cpp:492
 #, kde-format
 msgctxt "The name for a demo note"
 msgid "Demo"
