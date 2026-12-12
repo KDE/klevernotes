@@ -76,6 +76,33 @@ void EditorHighlighterPrivate::setFormat(const QTextCharFormat &format,
     }
 }
 
+bool EditorHighlighterPrivate::ensureBlockFormat(const int line)
+{
+    const QTextBlock block = editor->document()->findBlockByNumber(line);
+    if (!block.isValid()) {
+        return false;
+    }
+
+    auto &format = formats[line];
+    const int characterCount = block.length() - 1;
+    if (format.block == block && format.formats.size() == characterCount) {
+        return true;
+    }
+
+    format.block = block;
+    format.formats.clear();
+    format.formats.reserve(characterCount);
+
+    for (auto it = block.begin(); !it.atEnd(); ++it) {
+        const QTextFragment fragment = it.fragment();
+        if (fragment.isValid()) {
+            format.formats.insert(format.formats.size(), fragment.length(), fragment.charFormat());
+        }
+    }
+
+    return true;
+}
+
 void EditorHighlighterPrivate::applyFormatChanges()
 {
     bool formatsChanged = false;

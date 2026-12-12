@@ -52,6 +52,12 @@ public:
     void setFormat(const QTextCharFormat &format, long long int startLine, long long int startColumn, long long int endLine, long long int endColumn);
 
     /**
+     * @brief Ensure that the cached format for a document block is usable.
+     * @return Whether a valid block was found for @a line.
+     */
+    bool ensureBlockFormat(int line);
+
+    /**
      * @brief Apply formats that have changed.
      */
     void applyFormatChanges();

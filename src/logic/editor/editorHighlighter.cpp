@@ -45,8 +45,8 @@ void EditorHighlighter::setColors(const Colors &colors)
 
 void EditorHighlighter::cacheAndHighlight(QSharedPointer<MD::Document> doc, const bool highlight)
 {
+    restoreLink();
     m_highlightEnabled = highlight;
-    d->m_underlinedLink = {};
     d->clearFormats();
 
     d->doc = doc;
@@ -187,6 +187,12 @@ void EditorHighlighter::underlineLink(MD::Link *link)
     if (pos != d->m_underlinedLink) {
         restoreLink();
 
+        for (auto i = pos.startLine(); i <= pos.endLine(); ++i) {
+            if (!d->ensureBlockFormat(i)) {
+                return;
+            }
+        }
+
         QApplication::setOverrideCursor(Qt::PointingHandCursor);
 
         d->m_underlinedLink = pos;
@@ -216,11 +222,12 @@ void EditorHighlighter::underlineLink(MD::Link *link)
                 cursor.movePosition(QTextCursor::NextCharacter);
             }
 
+            auto &format = d->formats[i];
             if (!d->underlinedLinks.contains(i)) {
-                d->underlinedLinks.insert(i, d->formats[i]);
+                d->underlinedLinks.insert(i, format);
             }
 
-            d->formats[i].formats = formats;
+            format.formats = formats;
         }
 
         d->applyFormats();
@@ -233,7 +240,10 @@ void EditorHighlighter::restoreLink()
 {
     if (!d->m_underlinedLink.isNullPositions()) {
         for (auto i = d->m_underlinedLink.startLine(); i <= d->m_underlinedLink.endLine(); ++i) {
-            d->formats[i].formats = d->underlinedLinks[i].formats;
+            const auto previousFormat = d->underlinedLinks.constFind(i);
+            if (previousFormat != d->underlinedLinks.cend()) {
+                d->formats[i] = previousFormat.value();
+            }
         }
 
         d->m_underlinedLink = {};
