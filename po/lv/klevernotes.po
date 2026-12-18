@@ -1,0 +1,1886 @@
+# Latvian translation for klevernotes.
+# This file is distributed under the same license as the klevernotes package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: klevernotes\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-11 01:05+0000\n"
+"PO-Revision-Date: 2026-12-16 09:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#: contents/ui/dialogs/DeleteConfirmationDialog.qml:22
+#, kde-format
+msgctxt "@title:dialog, Confirmation for deletion of a note"
+msgid "Confirm Note Deletion"
+msgstr "Apstiprināt piezīmes dzēšanu"
+
+#: contents/ui/dialogs/DeleteConfirmationDialog.qml:23
+#, kde-format
+msgctxt "@title:dialog, Confirmation for deletion of a folder"
+msgid "Confirm Folder Deletion"
+msgstr "Apstiprināt mapes dzēšanu"
+
+#: contents/ui/dialogs/DeleteConfirmationDialog.qml:29
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Delete the note <filename>%1</filename>?"
+msgstr "Dzēst piezīmi <filename>%1</filename>?"
+
+#: contents/ui/dialogs/DeleteConfirmationDialog.qml:30
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Delete the folder <filename>%1</filename>?"
+msgstr "Dzēst mapi <filename>%1</filename>?"
+
+#: contents/ui/dialogs/DeleteConfirmationDialog.qml:39
+#, kde-format
+msgctxt "@label:check"
+msgid "Delete permanently"
+msgstr "Dzēst neatgriezeniski"
+
+#: contents/ui/dialogs/emojiDialog/EmojiGrid.qml:79
+#, kde-format
+msgid "No stickers"
+msgstr "Nav uzlīmju"
+
+#: contents/ui/dialogs/emojiDialog/EmojiGrid.qml:79
+#, kde-format
+msgid "No emojis"
+msgstr "Nav emocijzīmju"
+
+#: contents/ui/dialogs/FilePickerDialog.qml:14
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Image picker"
+msgstr "Attēla izvēle"
+
+#: contents/ui/dialogs/FontPickerDialog.qml:34
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Font selector"
+msgstr "Fonta izvēle"
+
+#: contents/ui/dialogs/imagePickerDialog/ImagePickerDialog.qml:30
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Image selector"
+msgstr "Attēla izvēle"
+
+#: contents/ui/dialogs/imagePickerDialog/ImagePickerDialog.qml:79
+#, kde-format
+msgctxt "@label:button, As in 'image from the internet'"
+msgid "Web image"
+msgstr "Tīmekļa attēls"
+
+#: contents/ui/dialogs/imagePickerDialog/ImagePickerDialog.qml:107
+#, kde-format
+msgctxt "label:button, Image from the local file system"
+msgid "Local image"
+msgstr "Lokāls attēls"
+
+#: contents/ui/dialogs/imagePickerDialog/ImagePickerDialog.qml:137
+#, kde-format
+msgctxt "@label:button"
+msgid "Paint an image"
+msgstr "Uzzīmēt attēlu"
+
+#: contents/ui/dialogs/imagePickerDialog/ImagePickerDialog.qml:159
+#, kde-format
+msgctxt "@label:button, Collection of image stored inside the note folder"
+msgid "Image collection"
+msgstr "Attēlu kolekcija"
+
+#: contents/ui/dialogs/imagePickerDialog/ImagePickerDialog.qml:232
+#, kde-format
+msgid ""
+"It appears that the image you selected does not exist or is not supported."
+msgstr "Izskatās, ka atlasītais attēls neeksistē vai netiek atbalstīts."
+
+#: contents/ui/dialogs/imagePickerDialog/ImagePickerDialog.qml:251
+#, kde-format
+msgctxt "@label:textbox, text associated to the selected image"
+msgid "Image text: "
+msgstr "Attēla teksts: "
+
+#: contents/ui/dialogs/imagePickerDialog/ImagePickerDialog.qml:260
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Place this image inside the note folder"
+msgstr "Novietot šo attēlu piezīmes mapē"
+
+#: contents/ui/dialogs/ItemPropertiesDialog.qml:21
+#, kde-kuit-format
+msgctxt "@title"
+msgid "<filename>%1</filename> properties"
+msgstr "<filename>%1</filename> īpašības"
+
+#: contents/ui/dialogs/ItemPropertiesDialog.qml:62
+#, kde-format
+msgctxt "@action:button"
+msgid "Icon"
+msgstr "Ikona"
+
+#: contents/ui/dialogs/ItemPropertiesDialog.qml:101
+#, kde-format
+msgctxt "@action:button"
+msgid "Color"
+msgstr "Krāsa"
+
+#: contents/ui/dialogs/ItemPropertiesDialog.qml:102
+#, kde-format
+msgctxt "Accessible description"
+msgid "Current color \"%1\""
+msgstr "Pašreizējā krāsa „%1“"
+
+#: contents/ui/dialogs/LeavePaintingDialog.qml:12
+#, kde-format
+msgctxt "@title:dialog"
+msgid "KleverNotes painting"
+msgstr "KleverNotes zīmēšana"
+
+#: contents/ui/dialogs/LeavePaintingDialog.qml:20
+#, kde-format
+msgctxt "@subtitle:dialog"
+msgid "You're about to leave without saving your drawing!"
+msgstr "Jūs gatavojaties aiziet, nesaglabājot zīmējumu!"
+
+#: contents/ui/dialogs/LeavePaintingDialog.qml:21
+#, kde-format
+msgctxt "@subtitle:dialog"
+msgid "Do you want to save it before leaving ?"
+msgstr "Vai vēlaties to saglabāt pirms aiziešanas?"
+
+#: contents/ui/dialogs/LinkDialog.qml:17
+#: contents/ui/dialogs/LinkNoteDialog.qml:19
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Create your link"
+msgstr "Izveidojiet saiti"
+
+#: contents/ui/dialogs/LinkDialog.qml:46
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Link local file"
+msgstr "Saistīt ar lokālu datni"
+
+#: contents/ui/dialogs/LinkDialog.qml:62 contents/ui/dialogs/URLDialog.qml:32
+#, kde-format
+msgctxt "@label:textbox, link URL, like the 'href' of an html <a> "
+msgid "URL:"
+msgstr "URL:"
+
+#: contents/ui/dialogs/LinkDialog.qml:75
+#: contents/ui/dialogs/LinkNoteDialog.qml:92
+#, kde-format
+msgctxt ""
+"@label:textbox, the displayed text of a link, in html: <a>This text</a> "
+msgid "Link text:"
+msgstr "Saites teksts:"
+
+#: contents/ui/dialogs/LinkNoteDialog.qml:37
+#, kde-format
+msgctxt "@label:combobox, 'a note' (the noun)"
+msgid "Note:"
+msgstr "Piezīme:"
+
+#: contents/ui/dialogs/MoveDialog.qml:23
+#, kde-kuit-format
+msgctxt "@title:dialog, to move a folder/note"
+msgid "Move <filename>%1</filename>?"
+msgstr "Pārvietot <filename>%1</filename>?"
+
+#: contents/ui/dialogs/MoveDialog.qml:39
+#, kde-format
+msgctxt "@subtitle:dialog"
+msgid "Where do you want to move this note ?"
+msgstr "Kur vēlaties pārvietot šo piezīmi?"
+
+#: contents/ui/dialogs/MoveDialog.qml:40
+#, kde-format
+msgctxt "@subtitle:dialog"
+msgid "Where do you want to move this folder ?"
+msgstr "Kur vēlaties pārvietot šo mapi?"
+
+#: contents/ui/dialogs/MoveDialog.qml:49
+#, kde-format
+msgctxt "@label:checkbox, move this folder/note to the root of the storage"
+msgid "Move to storage root"
+msgstr "Pārvietot uz krātuves sakni"
+
+#: contents/ui/dialogs/MoveDialog.qml:62
+#, kde-format
+msgctxt "@label:dialog"
+msgid "Search for a folder:"
+msgstr "Meklēt mapi:"
+
+#: contents/ui/dialogs/NamingDialog.qml:25
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Choose a name"
+msgstr "Izvēlieties nosaukumu"
+
+#: contents/ui/dialogs/NamingDialog.qml:58
+#, kde-format
+msgctxt "As in 'a name'"
+msgid "Name:"
+msgstr "Nosaukums:"
+
+#: contents/ui/dialogs/NamingErrorDialog.qml:16
+#, kde-format
+msgctxt ""
+"@title:dialog, 'storage' as in 'the folder where all the notes will be "
+"stored'"
+msgid "KleverNotes Storage"
+msgstr "KleverNotes krātuve"
+
+#: contents/ui/dialogs/NamingErrorDialog.qml:30
+#, kde-format
+msgctxt "@subtitle:dialog"
+msgid ""
+"This name starts with a dot, this may cause problem and is therefore not "
+"allowed."
+msgstr ""
+"Šis nosaukums sākas ar punktu, kas var radīt problēmas, tāpēc tas nav "
+"atļauts."
+
+#: contents/ui/dialogs/NamingErrorDialog.qml:31
+#, kde-format
+msgctxt "@subtitle:dialog"
+msgid "Please remove the dot or choose another name."
+msgstr "Noņemiet punktu vai izvēlieties citu nosaukumu."
+
+#: contents/ui/dialogs/NamingErrorDialog.qml:34
+#, kde-format
+msgctxt "@subtitle:dialog"
+msgid "This note already exists."
+msgstr "Šī piezīme jau eksistē."
+
+#: contents/ui/dialogs/NamingErrorDialog.qml:35
+#, kde-format
+msgctxt "@subtitle:dialog"
+msgid "This folder already exists."
+msgstr "Šī mape jau eksistē."
+
+#: contents/ui/dialogs/NamingErrorDialog.qml:37
+#, kde-format
+msgctxt "@subtitle:dialog"
+msgid "Please choose another name."
+msgstr "Izvēlieties citu nosaukumu."
+
+#: contents/ui/dialogs/NamingErrorDialog.qml:39
+#, kde-format
+msgctxt "@subtitle:dialog"
+msgid ""
+"This name contains '/', this may cause problem and is therefore not allowed."
+msgstr "Šajā nosaukumā ir „/“, kas var radīt problēmas, tāpēc tas nav atļauts."
+
+#: contents/ui/dialogs/NamingErrorDialog.qml:40
+#, kde-format
+msgctxt "@subtitle:dialog"
+msgid "Please remove the '/' or choose another name."
+msgstr "Noņemiet „/“ vai izvēlieties citu nosaukumu."
+
+#: contents/ui/dialogs/PrintingDialog.qml:21
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Printing Dialog"
+msgstr "Drukāšanas dialoglodziņš"
+
+#: contents/ui/dialogs/PrintingDialog.qml:36
+#, kde-format
+msgctxt "@label:button"
+msgid "Print html"
+msgstr "Drukāt HTML"
+
+#: contents/ui/dialogs/PrintingDialog.qml:46
+#, kde-format
+msgctxt "@label:button"
+msgid "Print to PDF"
+msgstr "Drukāt PDF"
+
+#: contents/ui/dialogs/PrintingDialog.qml:47
+#, kde-format
+msgctxt "@label:button"
+msgid "Disabled due to Flatpak limitations."
+msgstr "Izslēgts Flatpak ierobežojumu dēļ."
+
+#: contents/ui/dialogs/StorageConversionDialog.qml:12
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Mandatory operation"
+msgstr "Obligāta darbība"
+
+#: contents/ui/dialogs/StorageConversionDialog.qml:19
+#, kde-format
+msgctxt ""
+"@subtitle:dialog, 'storage' as in 'the folder where all the notes will be "
+"stored'"
+msgid ""
+"This storage appears to be using the old KleverNotes file structure which is "
+"no longer supported."
+msgstr ""
+"Šī krātuve, šķiet, lieto veco KleverNotes datņu struktūru, kas vairs netiek "
+"atbalstīta."
+
+#: contents/ui/dialogs/StorageConversionDialog.qml:21
+#, kde-format
+msgctxt "@subtitle:dialog, the standard Qt 'Apply' button"
+msgid ""
+"By pressing the 'Apply' button, you agree to convert the storage to the new "
+"structure (this should not be a destructive operation)."
+msgstr ""
+"Nospiežot pogu „Lietot“, jūs piekrītat pārveidot krātuvi uz jauno struktūru "
+"(tai nevajadzētu būt destruktīvai darbībai)."
+
+#: contents/ui/dialogs/StorageConversionDialog.qml:23
+#, kde-format
+msgctxt "@subtitle:dialog"
+msgid ""
+"You can cancel this operation by closing this dialog, which gives you time "
+"to back up your files if you want to."
+msgstr ""
+"Šo darbību var atcelt, aizverot šo dialoglodziņu; tā jums būs laiks, ja "
+"vēlaties, izveidot datņu rezerves kopiju."
+
+#: contents/ui/dialogs/StorageConversionDialog.qml:32
+#, kde-format
+msgctxt "@subtitle:dialog"
+msgid ""
+"Note: Any locally saved images will be moved from the 'Images' subfolder to "
+"the note’s parent folder."
+msgstr ""
+"Piezīme: visi lokāli saglabātie attēli tiks pārvietoti no apakšmapes "
+"„Images“ uz piezīmes vecākmapi."
+
+#: contents/ui/dialogs/StorageConversionDialog.qml:34
+#, kde-format
+msgctxt "@subtitle:dialog"
+msgid "Simply remove '/Images' from their path to make them reappear."
+msgstr "Lai tie atkal parādītos, vienkārši noņemiet no to ceļa „/Images“."
+
+#: contents/ui/dialogs/StorageDialog.qml:16
+#, kde-format
+msgctxt ""
+"Storage as in 'the folder where all the notes will be stored'; this text "
+"will be followed by the path to this folder"
+msgid "Storage created at "
+msgstr "Krātuve izveidota: "
+
+#: contents/ui/dialogs/StorageDialog.qml:17
+#, kde-format
+msgctxt ""
+"Storage as in 'the folder where all the notes will be stored'; this text "
+"will be followed by the path to this folder"
+msgid "Existing storage chosen at "
+msgstr "Izvēlēta esoša krātuve: "
+
+#: contents/ui/dialogs/StorageDialog.qml:22
+#, kde-format
+msgctxt ""
+"@subtitle:dialog, Storage as in 'the folder where all the notes will be "
+"stored'"
+msgid ""
+"It looks like this is your first time using this app!\n"
+"\n"
+"Please choose a location for your future KleverNotes storage or select an "
+"existing one."
+msgstr ""
+"Izskatās, ka lietojat šo lietotni pirmo reizi!\n"
+"\n"
+"Izvēlieties vietu nākamajai KleverNotes krātuvei vai atlasiet esošu."
+
+#: contents/ui/dialogs/StorageDialog.qml:26
+#, kde-format
+msgctxt ""
+"@title:dialog, Storage as in 'the folder where all the notes will be stored'"
+msgid "KleverNotes Storage"
+msgstr "KleverNotes krātuve"
+
+#: contents/ui/dialogs/StorageDialog.qml:49
+#, kde-format
+msgctxt ""
+"@label:button, Storage as in 'the folder where all the notes will be stored'"
+msgid "Existing storage"
+msgstr "Esoša krātuve"
+
+#: contents/ui/dialogs/StorageDialog.qml:51
+#, kde-format
+msgctxt ""
+"@label:button, Storage as in 'the folder where all the notes will be stored'"
+msgid "Change the storage path"
+msgstr "Mainīt krātuves ceļu"
+
+#: contents/ui/dialogs/StorageDialog.qml:65
+#, kde-format
+msgctxt ""
+"@label:button, Storage as in 'the folder where all the notes will be stored'"
+msgid "Create storage"
+msgstr "Izveidot krātuvi"
+
+#: contents/ui/dialogs/StorageDialog.qml:67
+#, kde-format
+msgctxt "Storage as in 'the folder where all the notes will be stored'"
+msgid "Create a new storage"
+msgstr "Izveidot jaunu krātuvi"
+
+#: contents/ui/dialogs/tableMakerDialog/TableMakerDialog.qml:21
+#, kde-format
+msgctxt "@title:dialog, table => an html table"
+msgid "Table creation"
+msgstr "Tabulas izveide"
+
+#: contents/ui/dialogs/tableMakerDialog/TableMakerDialog.qml:49
+#, kde-format
+msgctxt ""
+"@label, display the final size of the table %1 is the number of row and %2 "
+"the number of column"
+msgid "Size: %1 x %2"
+msgstr "Izmērs: %1 × %2"
+
+#: contents/ui/dialogs/tableMakerDialog/TableMakerDialog.qml:165
+#, kde-format
+msgctxt "@label:button"
+msgid "More options"
+msgstr "Vairāk opciju"
+
+#: contents/ui/dialogs/tableMakerDialog/TableMakerDialog.qml:219
+#, kde-format
+msgctxt "@label:spinbox, name, 'a row'"
+msgid "Row"
+msgstr "Rinda"
+
+#: contents/ui/dialogs/tableMakerDialog/TableMakerDialog.qml:231
+#, kde-format
+msgctxt "@label:spinbox, name, 'a column'"
+msgid "Column"
+msgstr "Kolonna"
+
+#: contents/ui/dialogs/tableMakerDialog/TableMakerDialog.qml:243
+#, kde-format
+msgctxt "@label:combobox"
+msgid "Alignment :"
+msgstr "Līdzinājums:"
+
+#: contents/ui/dialogs/tableMakerDialog/TableMakerDialog.qml:248
+#, kde-format
+msgctxt "@entry:combobox, alignment name"
+msgid "Left"
+msgstr "Pa kreisi"
+
+#: contents/ui/dialogs/tableMakerDialog/TableMakerDialog.qml:249
+#, kde-format
+msgctxt "@entry:combobox, alignment name"
+msgid "Center"
+msgstr "Centrā"
+
+#: contents/ui/dialogs/tableMakerDialog/TableMakerDialog.qml:250
+#, kde-format
+msgctxt "@entry:combobox, alignment name"
+msgid "Right"
+msgstr "Pa labi"
+
+#: contents/ui/dialogs/todoDialog/TextAreaDelegate.qml:166
+#, kde-format
+msgctxt "@label %1 is current text length, %2 is maximum length of text field"
+msgid "%1/%2"
+msgstr "%1/%2"
+
+#: contents/ui/dialogs/todoDialog/ToDoDialog.qml:17
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Add Todo"
+msgstr "Pievienot uzdevumu"
+
+#: contents/ui/dialogs/todoDialog/ToDoDialog.qml:24
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Title:"
+msgstr "Nosaukums:"
+
+#: contents/ui/dialogs/todoDialog/ToDoDialog.qml:26
+#, kde-format
+msgctxt "@placeholderText:textbox"
+msgid "Todo title (required)"
+msgstr "Uzdevuma nosaukums (obligāts)"
+
+#: contents/ui/dialogs/todoDialog/ToDoDialog.qml:38
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Description:"
+msgstr "Apraksts:"
+
+#: contents/ui/dialogs/todoDialog/ToDoDialog.qml:41
+#, kde-format
+msgctxt "@placeholderText:textbox"
+msgid "Optional"
+msgstr "Neobligāts"
+
+#: contents/ui/dialogs/URLDialog.qml:14
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Choose an URL"
+msgstr "Izvēlieties URL"
+
+#: contents/ui/Main.qml:28
+#, kde-format
+msgctxt "@title:ApplicationWindow"
+msgid "KleverNotes"
+msgstr "KleverNotes"
+
+#: contents/ui/pages/MainPage.qml:23
+#, kde-format
+msgctxt "@title:page"
+msgid "Welcome"
+msgstr "Laipni lūdzam"
+
+#: contents/ui/pages/MainPage.qml:119
+#, kde-format
+msgid "Welcome to KleverNotes!"
+msgstr "Laipni lūdzam KleverNotes!"
+
+#: contents/ui/pages/MainPage.qml:129
+#, kde-format
+msgid "Create or select a note to start working !"
+msgstr "Lai sāktu darbu, izveidojiet vai atlasiet piezīmi!"
+
+#: contents/ui/pages/PaintingPage.qml:24
+#, kde-format
+msgctxt "@title:page"
+msgid "Paint!"
+msgstr "Zīmējiet!"
+
+#: contents/ui/pages/PaintingPage.qml:33 contents/ui/pages/PrintingPage.qml:74
+#, kde-format
+msgctxt "@label:button"
+msgid "Save"
+msgstr "Saglabāt"
+
+#: contents/ui/pages/PaintingPage.qml:41
+#, kde-format
+msgctxt "@label:button, as in 'erase everything'"
+msgid "Clear"
+msgstr "Notīrīt"
+
+#: contents/ui/pages/PaintingPage.qml:51
+#, kde-format
+msgctxt "@label:action"
+msgid "Auto crop"
+msgstr "Automātiski apgriezt"
+
+#: contents/ui/pages/PaintingPage.qml:85
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Text to draw"
+msgstr "Zīmējamais teksts"
+
+#: contents/ui/pages/PrintingPage.qml:29
+#, kde-format
+msgctxt "@title:page"
+msgid "Print"
+msgstr "Drukāt"
+
+#: contents/ui/pages/PrintingPage.qml:39
+#, kde-format
+msgctxt "@label:ComboBox"
+msgid "Color theme"
+msgstr "Krāsu motīvs"
+
+#: contents/ui/pages/PrintingPage.qml:53
+#, kde-format
+msgctxt "@label:button, as in 'the background of an image'"
+msgid "Background"
+msgstr "Fons"
+
+#: contents/ui/pages/PrintingPage.qml:108
+#, kde-format
+msgid "This could cause visual artifacts near the end of the PDF."
+msgstr "Tas var radīt vizuālus artefaktus PDF beigās."
+
+#: contents/ui/pages/PrintingPage.qml:119
+#, kde-format
+msgctxt "@title:dialog, choose the location of where the file will be saved"
+msgid "Save note as PDF"
+msgstr "Saglabāt piezīmi kā PDF"
+
+#: contents/ui/pages/SettingsPage.qml:15
+#, kde-format
+msgctxt "@title:window"
+msgid "Settings"
+msgstr "Iestatījumi"
+
+#: contents/ui/pages/SettingsPage.qml:21
+#, kde-format
+msgid ""
+"Please choose a location for your future KleverNotes storage or select an "
+"existing one.\n"
+msgstr "Izvēlieties vietu nākamajai KleverNotes krātuvei vai atlasiet esošu.\n"
+
+#: contents/ui/painting/DrawingToolBarOptions.qml:50
+#, kde-format
+msgid "Width:"
+msgstr "Platums:"
+
+#: contents/ui/painting/DrawingToolBarOptions.qml:70
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Font:"
+msgstr "Fonts:"
+
+#: contents/ui/painting/DrawingToolBarOptions.qml:116
+#, kde-format
+msgid "Fill toolMode:"
+msgstr "Aizpildīšanas režīms:"
+
+#: contents/ui/painting/DrawingToolBarOptions.qml:126
+#, kde-format
+msgctxt "@combobox:entry, shape style"
+msgid "Fill"
+msgstr "Aizpildījums"
+
+#: contents/ui/painting/DrawingToolBarOptions.qml:127
+#, kde-format
+msgctxt "@combobox:entry, shape style"
+msgid "Outline"
+msgstr "Kontūra"
+
+#: contents/ui/painting/DrawingToolBarOptions.qml:128
+#, kde-format
+msgctxt "@combobox:entry, shape style"
+msgid "Outline and fill"
+msgstr "Kontūra un aizpildījums"
+
+#: contents/ui/painting/DrawingToolBarOptions.qml:142
+#, kde-format
+msgctxt ""
+"@label, the color in used to fill the shape, can be 'Primary' or 'Secondary'"
+msgid "Fill color"
+msgstr "Aizpildījuma krāsa"
+
+#: contents/ui/painting/DrawingToolBarOptions.qml:145
+#, kde-format
+msgctxt "@label, as in 'the primary color'"
+msgid "Primary"
+msgstr "Primārā"
+
+#: contents/ui/painting/DrawingToolBarOptions.qml:146
+#, kde-format
+msgctxt "@label, as in 'the secondary color'"
+msgid "Secondary"
+msgstr "Sekundārā"
+
+#: contents/ui/settings/DisplayPreview.qml:18
+#, kde-format
+msgctxt "@label:combobox"
+msgid "Style:"
+msgstr "Stils:"
+
+#: contents/ui/settings/DisplayPreview.qml:44
+#, kde-format
+msgctxt "@label:button"
+msgid "Text color:"
+msgstr "Teksta krāsa:"
+
+#: contents/ui/settings/DisplayPreview.qml:57
+#, kde-format
+msgctxt "@label:button"
+msgid "Title color:"
+msgstr "Virsraksta krāsa:"
+
+#: contents/ui/settings/DisplayPreview.qml:71
+#, kde-format
+msgctxt "@label:button"
+msgid "Link color:"
+msgstr "Saites krāsa:"
+
+#: contents/ui/settings/DisplayPreview.qml:84
+#, kde-format
+msgctxt "@label:button"
+msgid "Visited Link color:"
+msgstr "Apmeklētas saites krāsa:"
+
+#: contents/ui/settings/DisplayPreview.qml:99
+#, kde-format
+msgctxt "@label:button"
+msgid "Code color:"
+msgstr "Koda krāsa:"
+
+#: contents/ui/settings/DisplayPreview.qml:112
+#, kde-format
+msgctxt "@label:button"
+msgid "Highlight color:"
+msgstr "Izcelšanas krāsa:"
+
+#: contents/ui/settings/DisplayPreview.qml:123
+#, kde-format
+msgctxt "@label:textbox"
+msgid "General font:"
+msgstr "Vispārīgais fonts:"
+
+#: contents/ui/settings/DisplayPreview.qml:134
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Code block font:"
+msgstr "Koda bloka fonts:"
+
+#: contents/ui/settings/EditorHighlightPreview.qml:24
+#, kde-format
+msgctxt ""
+"@label:checkbox, a Markdown tag, e.g: the `#` for a header `# this is "
+"header`, similar concept as an html tag `<h1>`"
+msgid "Enable adaptive tag size"
+msgstr "Ieslēgt adaptīvu birku izmēru"
+
+#: contents/ui/settings/EditorHighlightPreview.qml:25
+#, kde-format
+msgctxt ""
+"@description:checkbox, a Markdown tag, e.g: the `#` for a header `# this is "
+"header`, similar concept as an html tag `<h1>`"
+msgid "The adaptive size will scale the tag size based on its surrounding."
+msgstr "Adaptīvais izmērs mērogo birkas izmēru atkarībā no tās apkārtnes."
+
+#: contents/ui/settings/EditorHighlightPreview.qml:26
+#, kde-format
+msgctxt ""
+"@description:checkbox, a Markdown tag, e.g: the `#` for a header `# this is "
+"header`, similar concept as an html tag `<h1>`"
+msgid ""
+"Example: a tag inside a header will be as large as the rest of the header "
+"text."
+msgstr ""
+"Piemērs: birka virsrakstā būs tikpat liela kā pārējais virsraksta teksts."
+
+#: contents/ui/settings/EditorHighlightPreview.qml:40
+#, kde-format
+msgctxt ""
+"@label:spinbox, a Markdown tag, e.g: the `#` for a header `# this is "
+"header`, similar concept as an html tag `<h1>`"
+msgid "Tag scale"
+msgstr "Birku mērogs"
+
+#: contents/ui/settings/EditorHighlightPreview.qml:82
+#, kde-format
+msgctxt ""
+"@example, the rest of the sentence is 'italic text and its tags', the second "
+"part is provided by another string"
+msgid "A title with a preview of"
+msgstr "Virsraksts ar priekšskatījumu:"
+
+#: contents/ui/settings/EditorHighlightPreview.qml:106
+#, kde-format
+msgctxt ""
+"@example, the first part of the sentence is 'A title with a preview of ', "
+"the first part is provided by another string"
+msgid "italic text and its tags"
+msgstr "slīpraksta teksts un tā birkas"
+
+#: contents/ui/settings/EditorTab.qml:19
+#, kde-format
+msgctxt "@title, general text editor settings"
+msgid "General"
+msgstr "Vispārīgi"
+
+#: contents/ui/settings/EditorTab.qml:30
+#, kde-format
+msgctxt "@label:textbox, the font used in the text editor"
+msgid "Editor font:"
+msgstr "Redaktora fonts:"
+
+#: contents/ui/settings/EditorTab.qml:44
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Use spaces for tab"
+msgstr "Tabulācijas vietā lietot atstarpes"
+
+#: contents/ui/settings/EditorTab.qml:56
+#, kde-format
+msgctxt "@label:combobox"
+msgid "Number of spaces"
+msgstr "Atstarpju skaits"
+
+#: contents/ui/settings/EditorTab.qml:73
+#, kde-format
+msgctxt "@title"
+msgid "Editor highlighting"
+msgstr "Redaktora izcelšana"
+
+#: contents/ui/settings/EditorTab.qml:85
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Enable editor highlighting"
+msgstr "Ieslēgt redaktora izcelšanu"
+
+#: contents/ui/settings/GeneralTab.qml:24
+#, kde-format
+msgctxt ""
+"@title, general storage settings, Storage as in 'the folder where all the "
+"notes will be stored'"
+msgid "Storage"
+msgstr "Krātuve"
+
+#: contents/ui/settings/GeneralTab.qml:35
+#, kde-format
+msgctxt ""
+"@label:textbox, Storage as in 'the folder where all the notes will be stored'"
+msgid "Storage path:"
+msgstr "Krātuves ceļš:"
+
+#: contents/ui/settings/GeneralTab.qml:53
+#, kde-format
+msgctxt "@title, general sidebar settings"
+msgid "Sidebar"
+msgstr "Sānjosla"
+
+#: contents/ui/settings/GeneralTab.qml:63 contents/ui/sideBar/ActionBar.qml:224
+#, kde-format
+msgid "New Folder"
+msgstr "Jauna mape"
+
+#: contents/ui/settings/GeneralTab.qml:64
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Default name for new folders:"
+msgstr "Jaunu mapju noklusējuma nosaukums:"
+
+#: contents/ui/settings/GeneralTab.qml:87 contents/ui/sideBar/ActionBar.qml:222
+#, kde-format
+msgid "New Note"
+msgstr "Jauna piezīme"
+
+#: contents/ui/settings/GeneralTab.qml:88
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Default name for new notes:"
+msgstr "Jaunu piezīmju noklusējuma nosaukums:"
+
+#: contents/ui/settings/GeneralTab.qml:110
+#, kde-format
+msgctxt "@label:switch"
+msgid "Sort Notes by Last Modified"
+msgstr "Kārtot piezīmes pēc pēdējās mainīšanas"
+
+#: contents/ui/settings/GeneralTab.qml:120
+#, kde-format
+msgctxt "@title, general text toolbar settings"
+msgid "Toolbar"
+msgstr "Rīkjosla"
+
+#: contents/ui/settings/GeneralTab.qml:128
+#, kde-format
+msgctxt "@title, list of visible toolbar actions"
+msgid "Visible"
+msgstr "Redzamās"
+
+#: contents/ui/settings/GeneralTab.qml:189
+#, kde-format
+msgctxt "@title, list of invisible toolbar actions"
+msgid "Invisible"
+msgstr "Neredzamās"
+
+#: contents/ui/settings/PluginsTab.qml:19
+#, kde-format
+msgctxt "@title"
+msgid "Utility plugins"
+msgstr "Utilītspraudņi"
+
+#: contents/ui/settings/PluginsTab.qml:31
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Enable note linking"
+msgstr "Ieslēgt piezīmju saistīšanu"
+
+#: contents/ui/settings/PluginsTab.qml:32
+#, kde-format
+msgctxt "@description:checkbox"
+msgid "Note linking allows you to create a link from one note to another."
+msgstr "Piezīmju saistīšana ļauj izveidot saiti no vienas piezīmes uz citu."
+
+#: contents/ui/settings/PluginsTab.qml:33
+#, kde-format
+msgctxt "@description:checkbox"
+msgid "Advice: restart the app once activated."
+msgstr "Padoms: pēc ieslēgšanas pārstartējiet lietotni."
+
+#: contents/ui/settings/PluginsTab.qml:44
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Enable PlantUML"
+msgstr "Ieslēgt PlantUML"
+
+#: contents/ui/settings/PluginsTab.qml:45
+#, kde-format
+msgctxt "@description:checkbox"
+msgid "PlantUML lets you create diagrams."
+msgstr "PlantUML ļauj veidot diagrammas."
+
+#: contents/ui/settings/PluginsTab.qml:46
+#, kde-format
+msgctxt "@description:checkbox"
+msgid ""
+"Note: creating diagrams can be slow. If you have a large number of diagrams, "
+"displaying them as images would be easier."
+msgstr ""
+"Piezīme: diagrammu veidošana var būt lēna. Ja diagrammu ir daudz, vieglāk "
+"būtu tās rādīt kā attēlus."
+
+#: contents/ui/settings/PluginsTab.qml:56
+#, kde-format
+msgctxt "@lable:switch"
+msgid "Enable dark background"
+msgstr "Ieslēgt tumšu fonu"
+
+#: contents/ui/settings/PluginsTab.qml:57
+#, kde-format
+msgctxt "@description:switch"
+msgid "PlantUML diagram will have a dark background."
+msgstr "PlantUML diagrammām būs tumšs fons."
+
+#: contents/ui/settings/PluginsTab.qml:68
+#, kde-format
+msgctxt "@title"
+msgid "Cosmetic plugins"
+msgstr "Kosmētiskie spraudņi"
+
+#: contents/ui/settings/PluginsTab.qml:80
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Enable code syntax highlighting"
+msgstr "Ieslēgt koda sintakses izcelšanu"
+
+#: contents/ui/settings/PluginsTab.qml:81
+#, kde-format
+msgctxt "@description:checkbox"
+msgid "List of supported highlighters"
+msgstr "Atbalstīto izcelšanas rīku saraksts"
+
+#: contents/ui/settings/PluginsTab.qml:91
+#, kde-format
+msgctxt "@label:combobox"
+msgid "Highlighter"
+msgstr "Izcelšanas rīks"
+
+#: contents/ui/settings/PluginsTab.qml:119
+#, kde-format
+msgctxt "@label:combobox"
+msgid "Highlighter style"
+msgstr "Izcelšanas rīka stils"
+
+#: contents/ui/settings/PluginsTab.qml:149
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Enable quick emoji"
+msgstr "Ieslēgt ātrās emocijzīmes"
+
+#: contents/ui/settings/PluginsTab.qml:151
+#, kde-format
+msgctxt ""
+"@description:checkbox, will be followed by the corresponding syntax, spacing "
+"between the end of the sentence and the syntax is already there"
+msgid "Quickly write emoji using the following syntax"
+msgstr "Ātri rakstiet emocijzīmes ar šādu sintaksi"
+
+#: contents/ui/settings/PluginsTab.qml:151
+#, kde-format
+msgctxt "@example, something representing a possible emoji short name"
+msgid "emoji_name"
+msgstr "emocijzīmes_nosaukums"
+
+#: contents/ui/settings/PluginsTab.qml:162
+#, kde-format
+msgctxt "@label:combobox"
+msgid "Default emoji tone"
+msgstr "Noklusējuma emocijzīmju tonis"
+
+#: contents/ui/settings/PluginsTab.qml:166
+#, kde-format
+msgctxt "@combobox:entry, As in 'default skin tone' (for an emoji), see '🫶'"
+msgid "Default"
+msgstr "Noklusējums"
+
+#: contents/ui/settings/PluginsTab.qml:167
+#, kde-format
+msgctxt "@combobox:entry, As in 'light skin tone' (for an emoji), see '🫶🏻'"
+msgid "Light"
+msgstr "Gaišs"
+
+#: contents/ui/settings/PluginsTab.qml:168
+#, kde-format
+msgctxt ""
+"@combobox:entry, As in 'medium light skin tone' (for an emoji), see '🫶🏼'"
+msgid "Medium light"
+msgstr "Vidēji gaišs"
+
+#: contents/ui/settings/PluginsTab.qml:169
+#, kde-format
+msgctxt "@combobox:entry, As in 'Medium skin tone' (for an emoji), see '🫶🏽'"
+msgid "Medium"
+msgstr "Vidējs"
+
+#: contents/ui/settings/PluginsTab.qml:170
+#, kde-format
+msgctxt ""
+"@combobox:entry, As in 'Medium-dark skin tone' (for an emoji), see '🫶🏾'"
+msgid "Medium dark"
+msgstr "Vidēji tumšs"
+
+#: contents/ui/settings/PluginsTab.qml:171
+#, kde-format
+msgctxt "@combobox:entry, As in 'dark skin tone' (for an emoji), see '🫶🏿'"
+msgid "Dark"
+msgstr "Tumšs"
+
+#: contents/ui/settings/PluginsTab.qml:185
+#, kde-format
+msgctxt "@lable:switch"
+msgid "Enable quick emoji dialog"
+msgstr "Ieslēgt ātro emocijzīmju dialoglodziņu"
+
+#: contents/ui/settings/PluginsTab.qml:186
+#, kde-format
+msgctxt "@description:switch"
+msgid ""
+"The emoji dialog insert the 'quick emoji' syntax instead of the actual emoji "
+"inside the text."
+msgstr ""
+"Emocijzīmju dialoglodziņš tekstā ievieto „ātrās emocijzīmes“ sintaksi, nevis "
+"pašu emocijzīmi."
+
+#: contents/ui/settings/TabBar.qml:13
+#, kde-format
+msgctxt "@label, tab (inside tab bar), general settings of the app"
+msgid "General"
+msgstr "Vispārīgi"
+
+#: contents/ui/settings/TabBar.qml:21
+#, kde-format
+msgctxt ""
+"@label, tab (inside tab bar), all settings related to the rendered preview "
+"of the note"
+msgid "Note preview"
+msgstr "Piezīmes priekšskatījums"
+
+#: contents/ui/settings/TabBar.qml:29
+#, kde-format
+msgctxt "@label, tab (inside tab bar), all settings related to the text editor"
+msgid "Editor"
+msgstr "Redaktors"
+
+#: contents/ui/settings/TabBar.qml:37
+#, kde-format
+msgctxt "@label, tab (inside tab bar), all things related to plugins"
+msgid "Plugins"
+msgstr "Spraudņi"
+
+#: contents/ui/sharedComponents/ActionsList.qml:14
+#: contents/ui/sharedComponents/ActionsList.qml:16
+#, kde-format
+msgctxt "@tooltip, text format, will be followed by the shortcut"
+msgid "Headers"
+msgstr "Virsraksti"
+
+#: contents/ui/sharedComponents/ActionsList.qml:16
+#, kde-format
+msgctxt "@tooltip, short form of 'number'"
+msgid "num"
+msgstr "nr."
+
+#: contents/ui/sharedComponents/ActionsList.qml:20
+#: contents/ui/sharedComponents/ActionsList.qml:23
+#, kde-format
+msgctxt "@tooltip, text format header level, will be followed by the shortcut"
+msgid "Header 1"
+msgstr "1. virsraksts"
+
+#: contents/ui/sharedComponents/ActionsList.qml:29
+#: contents/ui/sharedComponents/ActionsList.qml:32
+#, kde-format
+msgctxt "@tooltip, text format header level, will be followed by the shortcut"
+msgid "Header 2"
+msgstr "2. virsraksts"
+
+#: contents/ui/sharedComponents/ActionsList.qml:38
+#: contents/ui/sharedComponents/ActionsList.qml:41
+#, kde-format
+msgctxt "@tooltip, text format header level, will be followed by the shortcut"
+msgid "Header 3"
+msgstr "3. virsraksts"
+
+#: contents/ui/sharedComponents/ActionsList.qml:47
+#: contents/ui/sharedComponents/ActionsList.qml:50
+#, kde-format
+msgctxt "@tooltip, text format header level, will be followed by the shortcut"
+msgid "Header 4"
+msgstr "4. virsraksts"
+
+#: contents/ui/sharedComponents/ActionsList.qml:56
+#: contents/ui/sharedComponents/ActionsList.qml:59
+#, kde-format
+msgctxt "@tooltip, text format header level, will be followed by the shortcut"
+msgid "Header 5"
+msgstr "5. virsraksts"
+
+#: contents/ui/sharedComponents/ActionsList.qml:65
+#: contents/ui/sharedComponents/ActionsList.qml:68
+#, kde-format
+msgctxt "@tooltip, text format header level, will be followed by the shortcut"
+msgid "Header 6"
+msgstr "6. virsraksts"
+
+#: contents/ui/sharedComponents/ActionsList.qml:75
+#: contents/ui/sharedComponents/ActionsList.qml:77
+#, kde-format
+msgctxt "@tooltip, text format, will be followed by the shortcut"
+msgid "Bold"
+msgstr "Treknraksts"
+
+#: contents/ui/sharedComponents/ActionsList.qml:84
+#: contents/ui/sharedComponents/ActionsList.qml:86
+#, kde-format
+msgctxt "@tooltip, text format, will be followed by the shortcut"
+msgid "Italic"
+msgstr "Slīpraksts"
+
+#: contents/ui/sharedComponents/ActionsList.qml:93
+#: contents/ui/sharedComponents/ActionsList.qml:95
+#, kde-format
+msgctxt "@tooltip, text format, will be followed by the shortcut"
+msgid "Strikethrough"
+msgstr "Pārsvītrots"
+
+#: contents/ui/sharedComponents/ActionsList.qml:102
+#: contents/ui/sharedComponents/ActionsList.qml:104
+#, kde-format
+msgctxt "@tooltip, text format, will be followed by the shortcut"
+msgid "Code"
+msgstr "Kods"
+
+#: contents/ui/sharedComponents/ActionsList.qml:111
+#: contents/ui/sharedComponents/ActionsList.qml:113
+#, kde-format
+msgctxt "@tooltip, text format, will be followed by the shortcut"
+msgid "Quote"
+msgstr "Citāts"
+
+#: contents/ui/sharedComponents/ActionsList.qml:120
+#: contents/ui/sharedComponents/ActionsList.qml:122
+#, kde-format
+msgctxt "@tooltip, text format, will be followed by the shortcut"
+msgid "Image"
+msgstr "Attēls"
+
+#: contents/ui/sharedComponents/ActionsList.qml:127
+#: contents/ui/sharedComponents/ActionsList.qml:129
+#, kde-format
+msgctxt "@tooltip, text format, will be followed by the shortcut"
+msgid "Link"
+msgstr "Saite"
+
+#: contents/ui/sharedComponents/ActionsList.qml:134
+#: contents/ui/sharedComponents/ActionsList.qml:136
+#, kde-format
+msgctxt "@tooltip, text format, will be followed by the shortcut"
+msgid "Table"
+msgstr "Tabula"
+
+#: contents/ui/sharedComponents/ActionsList.qml:141
+#, kde-format
+msgctxt "@tooltip, text format, will be followed by the shortcut"
+msgid "Ordered List"
+msgstr "Numurēts saraksts"
+
+#: contents/ui/sharedComponents/ActionsList.qml:143
+#, kde-format
+msgctxt "@tooltip, text format, will be followed by the shortcut"
+msgid "Ordered list"
+msgstr "Numurēts saraksts"
+
+#: contents/ui/sharedComponents/ActionsList.qml:150
+#, kde-format
+msgctxt "@tooltip, text format, will be followed by the shortcut"
+msgid "Unordered List"
+msgstr "Nenumurēts saraksts"
+
+#: contents/ui/sharedComponents/ActionsList.qml:152
+#, kde-format
+msgctxt "@tooltip, text format, will be followed by the shortcut"
+msgid "Unordered list"
+msgstr "Nenumurēts saraksts"
+
+#: contents/ui/sharedComponents/ActionsList.qml:159
+#, kde-format
+msgctxt "@tooltip, text format, will be followed by the shortcut"
+msgid "Highlight"
+msgstr "Izcelt"
+
+#: contents/ui/sharedComponents/ActionsList.qml:161
+#, kde-format
+msgctxt "@tooltip, text format, will be followed by the shortcut"
+msgid "Text highlight"
+msgstr "Teksta izcēlums"
+
+#: contents/ui/sharedComponents/ActionsList.qml:168
+#: contents/ui/sharedComponents/ActionsList.qml:170
+#, kde-format
+msgctxt "@tooltip, text format, will be followed by the shortcut"
+msgid "Emoji"
+msgstr "Emocijzīme"
+
+#: contents/ui/sharedComponents/ActionsList.qml:175
+#, kde-format
+msgctxt "@tooltip, text format, will be followed by the shortcut"
+msgid "Link Note"
+msgstr "Saistīt piezīmi"
+
+#: contents/ui/sharedComponents/ActionsList.qml:177
+#, kde-format
+msgctxt "@tooltip, text format, will be followed by the shortcut"
+msgid "Link note"
+msgstr "Saistīt piezīmi"
+
+#: contents/ui/sideBar/ActionBar.qml:45
+#, kde-format
+msgctxt "@tooltip"
+msgid "Create a new folder"
+msgstr "Izveidot jaunu mapi"
+
+#: contents/ui/sideBar/ActionBar.qml:53
+#, kde-format
+msgctxt "@tooltip"
+msgid "Create a new note"
+msgstr "Izveidot jaunu piezīmi"
+
+#: contents/ui/sideBar/ActionBar.qml:61
+#, kde-format
+msgid "Rename"
+msgstr "Pārdēvēt"
+
+#: contents/ui/sideBar/ActionBar.qml:74
+#, kde-format
+msgid "Search"
+msgstr "Meklēt"
+
+#: contents/ui/sideBar/ActionBar.qml:91
+#, kde-format
+msgid "Collapse sidebar"
+msgstr "Sakļaut sānjoslu"
+
+#: contents/ui/sideBar/ActionBar.qml:92
+#, kde-format
+msgid "Expand sidebar"
+msgstr "Izvērst sānjoslu"
+
+#: contents/ui/sideBar/ContextMenu.qml:18
+#, kde-format
+msgctxt "@item:menu"
+msgid "New folder"
+msgstr "Jauna mape"
+
+#: contents/ui/sideBar/ContextMenu.qml:27
+#, kde-format
+msgctxt "@item:menu"
+msgid "New note"
+msgstr "Jauna piezīme"
+
+#: contents/ui/sideBar/ContextMenu.qml:36
+#, kde-format
+msgctxt "@item:menu"
+msgid "Rename"
+msgstr "Pārdēvēt"
+
+#: contents/ui/sideBar/ContextMenu.qml:45
+#, kde-format
+msgctxt "@item:menu"
+msgid "Move"
+msgstr "Pārvietot"
+
+#: contents/ui/sideBar/ContextMenu.qml:54
+#, kde-format
+msgctxt "@item:menu"
+msgid "Delete"
+msgstr "Dzēst"
+
+#: contents/ui/sideBar/ContextMenu.qml:63
+#, kde-format
+msgctxt "@item:menu"
+msgid "Properties"
+msgstr "Īpašības"
+
+#: contents/ui/sideBar/SearchBar.qml:78
+#, kde-format
+msgid "From"
+msgstr "No"
+
+#: contents/ui/sideBar/SearchBar.qml:125
+#, kde-format
+msgid "No search results"
+msgstr "Nav meklēšanas rezultātu"
+
+#: contents/ui/sideBar/Sidebar.qml:89
+#, kde-format
+msgid "Show notes"
+msgstr "Rādīt piezīmes"
+
+#: contents/ui/sideBar/Sidebar.qml:110 contents/ui/sideBar/Sidebar.qml:224
+#, kde-format
+msgid "Cheat sheet"
+msgstr "Ātrā uzziņa"
+
+#: contents/ui/sideBar/Sidebar.qml:126 contents/ui/sideBar/Sidebar.qml:236
+#, kde-format
+msgid "Settings"
+msgstr "Iestatījumi"
+
+#: contents/ui/sideBar/Sidebar.qml:141 contents/ui/sideBar/Sidebar.qml:248
+#, kde-format
+msgid "About KleverNotes"
+msgstr "Par KleverNotes"
+
+#: contents/ui/textEditor/BottomToolBar.qml:23
+#, kde-format
+msgctxt "@label:button"
+msgid "TODO"
+msgstr "UZDEVUMI"
+
+#: contents/ui/textEditor/BottomToolBar.qml:59
+#, kde-format
+msgctxt "@label:button, as in 'A note'"
+msgid "Note"
+msgstr "Piezīme"
+
+#: contents/ui/textEditor/CheatSheet.qml:16
+#, kde-format
+msgctxt "@window:title"
+msgid "Markdown Cheat Sheet"
+msgstr "Markdown ātrā uzziņa"
+
+#: contents/ui/textEditor/CheatSheet.qml:38
+#: contents/ui/textEditor/TextDisplay.qml:77
+#: contents/ui/textEditor/TextDisplay.qml:105
+#, kde-format
+msgid "Copied !"
+msgstr "Nokopēts!"
+
+#: contents/ui/textEditor/CheatSheet.qml:45
+#, kde-format
+msgctxt "@title, cheat sheet section"
+msgid "Basic syntax"
+msgstr "Pamata sintakse"
+
+#: contents/ui/textEditor/CheatSheet.qml:52
+#, kde-format
+msgid "Heading"
+msgstr "Virsraksts"
+
+#: contents/ui/textEditor/CheatSheet.qml:53
+#, kde-format
+msgctxt "example"
+msgid "Heading1"
+msgstr "Virsraksts1"
+
+#: contents/ui/textEditor/CheatSheet.qml:58
+#, kde-format
+msgid "Bold"
+msgstr "Treknraksts"
+
+#: contents/ui/textEditor/CheatSheet.qml:59
+#, kde-format
+msgctxt "example"
+msgid "Bold text"
+msgstr "Teksts treknrakstā"
+
+#: contents/ui/textEditor/CheatSheet.qml:64
+#, kde-format
+msgid "Italic"
+msgstr "Slīpraksts"
+
+#: contents/ui/textEditor/CheatSheet.qml:65
+#, kde-format
+msgctxt "example"
+msgid "Italic text"
+msgstr "Teksts slīprakstā"
+
+#: contents/ui/textEditor/CheatSheet.qml:70
+#, kde-format
+msgid "Blockquote"
+msgstr "Bloka citāts"
+
+#: contents/ui/textEditor/CheatSheet.qml:71
+#, kde-format
+msgctxt "example"
+msgid "Quote"
+msgstr "Citāts"
+
+#: contents/ui/textEditor/CheatSheet.qml:76
+#, kde-format
+msgid "Ordered list"
+msgstr "Numurēts saraksts"
+
+#: contents/ui/textEditor/CheatSheet.qml:77
+#: contents/ui/textEditor/CheatSheet.qml:84
+#, kde-format
+msgctxt "example"
+msgid "First item"
+msgstr "Pirmais vienums"
+
+#: contents/ui/textEditor/CheatSheet.qml:78
+#: contents/ui/textEditor/CheatSheet.qml:85
+#, kde-format
+msgctxt "example"
+msgid "Second item"
+msgstr "Otrais vienums"
+
+#: contents/ui/textEditor/CheatSheet.qml:83
+#, kde-format
+msgid "Unordered list"
+msgstr "Nenumurēts saraksts"
+
+#: contents/ui/textEditor/CheatSheet.qml:90
+#, kde-format
+msgid "Code"
+msgstr "Kods"
+
+#: contents/ui/textEditor/CheatSheet.qml:91
+#, kde-format
+msgctxt "example"
+msgid "Inline code"
+msgstr "Iekļauts kods"
+
+#: contents/ui/textEditor/CheatSheet.qml:96
+#, kde-format
+msgctxt "@label, horizontal rule => <hr> html tag"
+msgid "Rule"
+msgstr "Horizontāla līnija"
+
+#: contents/ui/textEditor/CheatSheet.qml:102
+#, kde-format
+msgid "Link"
+msgstr "Saite"
+
+#: contents/ui/textEditor/CheatSheet.qml:103
+#, kde-format
+msgctxt "example"
+msgid "title"
+msgstr "virsraksts"
+
+#: contents/ui/textEditor/CheatSheet.qml:103
+#, kde-format
+msgctxt "example"
+msgid "https://www.example.com"
+msgstr "https://www.example.com"
+
+#: contents/ui/textEditor/CheatSheet.qml:108
+#, kde-format
+msgid "Image"
+msgstr "Attēls"
+
+#: contents/ui/textEditor/CheatSheet.qml:109
+#, kde-format
+msgctxt "example"
+msgid "alt text"
+msgstr "alternatīvais teksts"
+
+#: contents/ui/textEditor/CheatSheet.qml:109
+#, kde-format
+msgctxt "example"
+msgid "image"
+msgstr "attēls"
+
+#: contents/ui/textEditor/CheatSheet.qml:116
+#, kde-format
+msgctxt "@title, cheat sheet section"
+msgid "Extended syntax"
+msgstr "Paplašinātā sintakse"
+
+#: contents/ui/textEditor/CheatSheet.qml:123
+#, kde-format
+msgid "Table"
+msgstr "Tabula"
+
+#: contents/ui/textEditor/CheatSheet.qml:124
+#, kde-format
+msgctxt "@label, noun, 'The left side of something'"
+msgid "Left"
+msgstr "Pa kreisi"
+
+#: contents/ui/textEditor/CheatSheet.qml:124
+#, kde-format
+msgctxt "@label, verb, 'To center something'"
+msgid "Center"
+msgstr "Centrēt"
+
+#: contents/ui/textEditor/CheatSheet.qml:124
+#, kde-format
+msgctxt "@label, noun, 'The right side of something"
+msgid "Right"
+msgstr "Pa labi"
+
+#: contents/ui/textEditor/CheatSheet.qml:126
+#, kde-format
+msgctxt "example"
+msgid "Cell 1"
+msgstr "1. šūna"
+
+#: contents/ui/textEditor/CheatSheet.qml:126
+#, kde-format
+msgctxt "example"
+msgid "Cell 2"
+msgstr "2. šūna"
+
+#: contents/ui/textEditor/CheatSheet.qml:126
+#, kde-format
+msgctxt "example"
+msgid "Cell 3"
+msgstr "3. šūna"
+
+#: contents/ui/textEditor/CheatSheet.qml:131
+#, kde-format
+msgid "Fenced code block"
+msgstr "Iežogots koda bloks"
+
+#: contents/ui/textEditor/CheatSheet.qml:133
+#, kde-format
+msgctxt "example"
+msgid "Sample text here..."
+msgstr "Parauga teksts šeit…"
+
+#: contents/ui/textEditor/CheatSheet.qml:139
+#, kde-format
+msgid "Strikethrough"
+msgstr "Pārsvītrots"
+
+#: contents/ui/textEditor/CheatSheet.qml:140
+#, kde-format
+msgctxt "example, something wrong"
+msgid "The world is flat."
+msgstr "Pasaule ir plakana."
+
+#: contents/ui/textEditor/CheatSheet.qml:145
+#, kde-format
+msgid "Task list"
+msgstr "Uzdevumu saraksts"
+
+#: contents/ui/textEditor/CheatSheet.qml:146
+#, kde-format
+msgctxt "example"
+msgid "Make more foo"
+msgstr "Izdarīt vairāk foo"
+
+#: contents/ui/textEditor/CheatSheet.qml:147
+#, kde-format
+msgctxt "example"
+msgid "Make more bar"
+msgstr "Izdarīt vairāk bar"
+
+#: contents/ui/textEditor/CheatSheet.qml:152
+#, kde-format
+msgid "Highlight"
+msgstr "Izcēlums"
+
+#: contents/ui/textEditor/CheatSheet.qml:153
+#, kde-format
+msgctxt "example"
+msgid "highlighted text"
+msgstr "izcelts teksts"
+
+#: contents/ui/textEditor/CheatSheet.qml:158
+#, kde-format
+msgid "Subscript"
+msgstr "Apakšraksts"
+
+#: contents/ui/textEditor/CheatSheet.qml:159
+#, kde-format
+msgctxt "example"
+msgid "subscript text"
+msgstr "apakšraksta teksts"
+
+#: contents/ui/textEditor/CheatSheet.qml:164
+#, kde-format
+msgid "Superscript"
+msgstr "Augšraksts"
+
+#: contents/ui/textEditor/CheatSheet.qml:165
+#, kde-format
+msgctxt "example"
+msgid "superscript text"
+msgstr "augšraksta teksts"
+
+#: contents/ui/textEditor/CheatSheet.qml:172
+#, kde-format
+msgctxt "@title, cheat sheet section"
+msgid "KleverNotes plugins"
+msgstr "KleverNotes spraudņi"
+
+#: contents/ui/textEditor/CheatSheet.qml:181
+#, kde-format
+msgid "Note link"
+msgstr "Piezīmes saite"
+
+#: contents/ui/textEditor/CheatSheet.qml:183
+#, kde-format
+msgctxt ""
+"example, These are placeholders, not XML tags. Please translate to your "
+"language"
+msgid "<path to note>/<note name>"
+msgstr "<ceļš uz piezīmi>/<piezīmes nosaukums>"
+
+#. i18nc("example", "header")
+#: contents/ui/textEditor/CheatSheet.qml:186
+#, kde-format
+msgctxt "example"
+msgid "displayed name"
+msgstr "attēlotais nosaukums"
+
+#: contents/ui/textEditor/EditorView.qml:36
+#, kde-format
+msgctxt "@tooltip, will be followed by the shortcut"
+msgid "Linked notes"
+msgstr "Saistītās piezīmes"
+
+#: contents/ui/textEditor/EditorView.qml:47
+#, kde-format
+msgctxt "@tooltip, Print action, will be followed by the shortcut"
+msgid "Print"
+msgstr "Drukāt"
+
+#: contents/ui/textEditor/EditorView.qml:59
+#, kde-format
+msgctxt "@tooltip, will be followed by the shortcut"
+msgid "View/Hide editor"
+msgstr "Rādīt/slēpt redaktoru"
+
+#: contents/ui/textEditor/EditorView.qml:75
+#, kde-format
+msgctxt ""
+"@tooltip, display as in 'the note preview', will be followed by the shortcut"
+msgid "View/Hide preview"
+msgstr "Rādīt/slēpt priekšskatījumu"
+
+#: contents/ui/textEditor/EditorView.qml:105
+#, kde-format
+msgctxt "@title:dialog, choose the location of where the file will be saved"
+msgid "Save note as html"
+msgstr "Saglabāt piezīmi kā HTML"
+
+#: contents/ui/textEditor/NotesMap.qml:17
+#, kde-format
+msgctxt "@window:title"
+msgid "Linked notes map"
+msgstr "Saistīto piezīmju karte"
+
+#: contents/ui/textEditor/NotesMap.qml:37
+#, kde-format
+msgctxt "@title, notes map section"
+msgid "Existing notes"
+msgstr "Esošās piezīmes"
+
+#: contents/ui/textEditor/NotesMap.qml:63
+#, kde-format
+msgctxt "@title, notes map section"
+msgid "Missing notes"
+msgstr "Trūkstošās piezīmes"
+
+#: contents/ui/textEditor/NotesMap.qml:75
+#: contents/ui/textEditor/TextDisplay.qml:125
+#, kde-format
+msgctxt "@notification, error message %1 is a path"
+msgid "%1 doesn't exists"
+msgstr "%1 neeksistē"
+
+#: contents/ui/textEditor/TextToolBar.qml:179
+#: contents/ui/textEditor/TextToolBar.qml:180
+#: contents/ui/textEditor/TextToolBar.qml:181
+#: contents/ui/textEditor/TextToolBar.qml:183
+#: contents/ui/textEditor/TextToolBar.qml:184
+#, kde-format
+msgid "Header"
+msgstr "Galvene"
+
+#: contents/ui/todoEditor/ToDoView.qml:22
+#, kde-format
+msgctxt "@label:button, checked as in 'the todos that are checked'"
+msgid "Clear checked"
+msgstr "Notīrīt atzīmētos"
+
+#: contents/ui/todoEditor/ToDoView.qml:77
+#, kde-format
+msgctxt "@action:button"
+msgid "Add new todo"
+msgstr "Pievienot jaunu uzdevumu"
+
+#: logic/kleverUtility.cpp:108
+#, kde-format
+msgid ""
+"/*            \n"
+"This file is a copy of the default CSS style for the note "
+"display.            \n"
+"Feel free to edit it or make your own.            \n"
+"Note: each style need to have a different name.            \n"
+"*/\n"
+msgstr ""
+"/*            \n"
+"Šī datne ir noklusējuma CSS stila kopija piezīmju attēlošanai.            \n"
+"Droši rediģējiet to vai izveidojiet savu.            \n"
+"Piezīme: katram stilam jābūt citam nosaukumam.            \n"
+"*/\n"
+
+#: logic/parser/plugins/emoji/emojiModel.cpp:152
+#: logic/parser/plugins/emoji/emojiModel.cpp:210
+#, kde-format
+msgctxt "Previously used emojis"
+msgid "History"
+msgstr "Vēsture"
+
+#: logic/parser/plugins/emoji/emojiModel.cpp:157
+#, kde-format
+msgctxt "'Smileys' is a category of emoji"
+msgid "Smileys"
+msgstr "Smaidiņi"
+
+#: logic/parser/plugins/emoji/emojiModel.cpp:162
+#, kde-format
+msgctxt "'People' is a category of emoji"
+msgid "People"
+msgstr "Cilvēki"
+
+#: logic/parser/plugins/emoji/emojiModel.cpp:167
+#, kde-format
+msgctxt "'Nature' is a category of emoji"
+msgid "Nature"
+msgstr "Daba"
+
+#: logic/parser/plugins/emoji/emojiModel.cpp:172
+#, kde-format
+msgctxt "'Food' is a category of emoji"
+msgid "Food"
+msgstr "Ēdiens"
+
+#: logic/parser/plugins/emoji/emojiModel.cpp:177
+#, kde-format
+msgctxt "'Activities' is a category of emoji"
+msgid "Activities"
+msgstr "Aktivitātes"
+
+#: logic/parser/plugins/emoji/emojiModel.cpp:182
+#, kde-format
+msgctxt "'Travel' is  a category of emoji"
+msgid "Travel"
+msgstr "Ceļošana"
+
+#: logic/parser/plugins/emoji/emojiModel.cpp:187
+#, kde-format
+msgctxt "'Objects' is a category of emoji"
+msgid "Objects"
+msgstr "Objekti"
+
+#: logic/parser/plugins/emoji/emojiModel.cpp:192
+#, kde-format
+msgctxt "'Symbols' is a category of emoji"
+msgid "Symbols"
+msgstr "Simboli"
+
+#: logic/parser/plugins/emoji/emojiModel.cpp:197
+#, kde-format
+msgctxt "'Flags' is a category of emoji"
+msgid "Flags"
+msgstr "Karogi"
+
+#: logic/parser/plugins/emoji/emojiModel.cpp:216
+#, kde-format
+msgctxt "'Custom' is a category of emoji"
+msgid "Custom"
+msgstr "Pielāgotas"
+
+#: logic/printing/printingHelper.cpp:34
+#, kde-format
+msgid "An error occurred while trying to copy this PDF."
+msgstr "Mēģinot kopēt šo PDF, radās kļūda."
+
+#: logic/treeview/oldModelConverter.cpp:65 logic/treeview/treeModel.cpp:482
+#, kde-format
+msgctxt "Main folder name, where all the notes will be stored by default"
+msgid "Notes"
+msgstr "Piezīmes"
+
+#: logic/treeview/treeModel.cpp:203
+#, kde-format
+msgid "An error occurred while trying to remove this item."
+msgstr "Mēģinot izņemt šo vienumu, radās kļūda."
+
+#: logic/treeview/treeModel.cpp:269
+#, kde-format
+msgid "An error occurred while trying to move this item."
+msgstr "Mēģinot pārvietot šo vienumu, radās kļūda."
+
+#: logic/treeview/treeModel.cpp:373
+#, kde-format
+msgid "An error occurred while trying to rename this item."
+msgstr "Mēģinot pārdēvēt šo vienumu, radās kļūda."
+
+#: logic/treeview/treeModel.cpp:459
+#, kde-format
+msgid "An error occurred while trying to create the note."
+msgstr "Mēģinot izveidot piezīmi, radās kļūda."
+
+#: logic/treeview/treeModel.cpp:471
+#, kde-format
+msgid "An error occurred while trying to create this folder."
+msgstr "Mēģinot izveidot šo mapi, radās kļūda."
+
+#: logic/treeview/treeModel.cpp:479
+#, kde-format
+msgid "An error occurred while trying to create the storage."
+msgstr "Mēģinot izveidot krātuvi, radās kļūda."
+
+#: logic/treeview/treeModel.cpp:480
+#, kde-format
+msgid "An error occurred while trying to create the demo note."
+msgstr "Mēģinot izveidot demonstrācijas piezīmi, radās kļūda."
+
+#: logic/treeview/treeModel.cpp:492
+#, kde-format
+msgctxt "The name for a demo note"
+msgid "Demo"
+msgstr "Demonstrācija"
+
+#: main.cpp:46
+#, kde-format
+msgctxt "@title"
+msgid "KleverNotes"
+msgstr "KleverNotes"
+
+#: main.cpp:50
+#, kde-format
+msgid "Note taking and management application"
+msgstr "Piezīmju veidošanas un pārvaldības lietotne"
+
+#: main.cpp:54
+#, kde-format
+msgid "(c) 2022-2025"
+msgstr "(c) 2022-2025"
+
+#: main.cpp:55
+#, kde-format
+msgctxt "@info:credit"
+msgid "Louis Schul"
+msgstr "Louis Schul"
+
+#: main.cpp:60
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Rihards Priedītis"
+
+#: main.cpp:60
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "rprieditis@gmail.com"
