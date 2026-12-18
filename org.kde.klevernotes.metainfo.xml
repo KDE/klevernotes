@@ -24,6 +24,7 @@
   <name xml:lang="it">KleverNotes</name>
   <name xml:lang="ka">KleverNotes</name>
   <name xml:lang="ko">KleverNotes</name>
+  <name xml:lang="lv">KleverNotes</name>
   <name xml:lang="nl">KleverNotes</name>
   <name xml:lang="pl">KleverNotes</name>
   <name xml:lang="pt">KleverNotes</name>
@@ -56,6 +57,7 @@
   <summary xml:lang="it">Prendi e gestisci i tuoi appunti</summary>
   <summary xml:lang="ka">შექმენით და მართეთ თქვენი შენიშვნები</summary>
   <summary xml:lang="ko">메모를 작성하고 관리</summary>
+  <summary xml:lang="lv">Veidojiet un pārvaldiet piezīmes</summary>
   <summary xml:lang="nl">Neem notities op en beheer ze</summary>
   <summary xml:lang="pl">Sporządzaj i zarządzaj swoimi notatkami</summary>
   <summary xml:lang="pt-BR">Faça e gerencie suas anotações</summary>
@@ -110,6 +112,7 @@
     <p xml:lang="it">KleverNotes è un'applicazione per prendere appunti e gestire i tuoi dispositivi mobili e desktop. Utilizza markdown e ti consente di visualizzare in anteprima i tuoi contenuti.</p>
     <p xml:lang="ka">KleverNotes ჩანიშვნისა და შენიშვნების მართვის აპლიკაციაა თქვენი მობილურისა და სახლის კომპიუტერისთვის. ის მარკდაუნს იყენებს და საშუალებას გაძლევთ, გადახედოთ შემცველობას, რომელიც თქვენ გეკუთვნით.</p>
     <p xml:lang="ko">KleverNotes는 모바일 장치 및 데스크톱용 메모 작성 및 관리 앱입니다. 마크다운 형식을 지원하며 내용을 미리 볼 수 있습니다.</p>
+    <p xml:lang="lv">KleverNotes ir piezīmju veidošanas un pārvaldības lietotne mobilajām un darbvirsmas ierīcēm. Tā lieto Markdown un ļauj priekšskatīt saturu.</p>
     <p xml:lang="nl">KleverNotes is een toepassing voor maken en beheren van notities voor mobiele en bureaublad apparaten. Het gebruikt markdown en biedt u het bekijken van een voorbeeld van uw inhoud.</p>
     <p xml:lang="pl">KleverNotes jest aplikacją do robienia i zarządzania notatkami dla urządzeń przenośnych i biurkowych. Używa markdown i umożliwia podgląd treści.</p>
     <p xml:lang="pt">O KleverNotes é uma aplicação para tirar e gerir notas no seu telemóvel e no seu computador. Use o Markdown e permite-lhe antever o seu conteúdo.</p>
@@ -141,6 +144,7 @@
       <caption xml:lang="it">Pagina principale su PC desktop</caption>
       <caption xml:lang="ka">მთავარი გვერდი სამუშაო PC-ზე</caption>
       <caption xml:lang="ko">데스크톱에서의 주 페이지</caption>
+      <caption xml:lang="lv">Galvenā lapa galddatorā</caption>
       <caption xml:lang="nl">Hoofdpagina op PC met bureaublad</caption>
       <caption xml:lang="pt-BR">Página principal em um computador Desktop</caption>
       <caption xml:lang="ru">Главная страница на настольном компьютере</caption>
@@ -173,6 +177,7 @@
       <caption xml:lang="it">Pagine principale su fattore di forma piccolo</caption>
       <caption xml:lang="ka">მთავარი გვერდი პატარა ადგილას</caption>
       <caption xml:lang="ko">작은 화면에서의 주 페이지</caption>
+      <caption xml:lang="lv">Galvenā lapa mazā ierīcē</caption>
       <caption xml:lang="nl">Hoofdpagina op kleine vormfactor</caption>
       <caption xml:lang="pl">Główna strona na urządzeniu przenośnym</caption>
       <caption xml:lang="pt-BR">Página principal em um dispositivo pequeno</caption>
@@ -207,6 +212,7 @@
       <caption xml:lang="it">Pagina Da fare</caption>
       <caption xml:lang="ka">განრიგის გვერდი</caption>
       <caption xml:lang="ko">할 일 페이지</caption>
+      <caption xml:lang="lv">Uzdevumu lapa</caption>
       <caption xml:lang="nl">Pagina te-doen</caption>
       <caption xml:lang="pl">Strona zadań</caption>
       <caption xml:lang="pt-BR">Página de tarefas</caption>
@@ -242,6 +248,7 @@
       <caption xml:lang="it">Pagina di disegno</caption>
       <caption xml:lang="ka">ხატვის გვერდი</caption>
       <caption xml:lang="ko">그리기 페이지</caption>
+      <caption xml:lang="lv">Zīmēšanas lapa</caption>
       <caption xml:lang="nl">Pagina om op te tekenen</caption>
       <caption xml:lang="pl">Strona rysowania</caption>
       <caption xml:lang="pt-BR">Página de desenho</caption>
@@ -278,6 +285,7 @@
         <p xml:lang="ia">actualisa md4qt a version 5.0.15: Igor Mironchik, creator de md4qt.</p>
         <p xml:lang="it">aggiornamento di md4qt alla versione 5.0.15: Igor Mironchik, autore di md4qt.</p>
         <p xml:lang="ka">md4qt განახლდა ვერსიამდე 5.0.15: იგორ მირონჩიკი, md4qt-ის ავტორი.</p>
+        <p xml:lang="lv">md4qt atjaunināts uz versiju 5.0.15: Igor Mironchik, md4qt radītājs.</p>
         <p xml:lang="nl">Werk md4qt bij naar versie 5.0.15: Igor Mironchik, maker van md4qt.</p>
         <p xml:lang="pt-BR">Atualização do md4qt para a versão 5.0.15: Igor Mironchik, criador do md4qt.</p>
         <p xml:lang="ru">Обновление md4qt до версии 5.0.15: Igor Mironchik, создатель md4qt.</p>
@@ -303,6 +311,7 @@
         <p xml:lang="ia">md4qt version 5.0.0 ha essite introducite in KleverNotes, apportante major meliorationes: Gratias a Igor Mironchik, creator de md4qt.</p>
         <p xml:lang="it">La versione 5.0.0 di md4qt è stata introdotta in KleverNotes, apportando importanti miglioramenti: un ringraziamento speciale a Igor Mironchik, creatore di md4qt.</p>
         <p xml:lang="ka">KleverNotes-ში დაინერგა md4qt ვერსიით 5.0.0 და მან მნიშვნელოვანი გაუმჯობესებები მოიტანა თან: მადლობა იგორ მირონჩიკს, md4qt-ის ავტორს.</p>
+        <p xml:lang="lv">KleverNotes ieviesta md4qt versija 5.0.0, kas sniedz būtiskus uzlabojumus. Paldies md4qt radītājam Igor Mironchik.</p>
         <p xml:lang="nl">md4qt versie 5.0.0 is toegevoegd aan KleverNotes en brengt belangrijke verbeteringen met zich mee. Met dank aan Igor Mironchik, de maker van md4qt.</p>
         <p xml:lang="pt-BR">md4qt versão 5.0.0 foi introduzido ao KleverNotes, trazendo grandes melhorias: Graças ao Igor Mironchik, criador do md4qt.</p>
         <p xml:lang="ru">В KleverNotes добавлена версия md4qt 5.0.0 с существенными улучшениями. Благодарность Igor Mironchik, создателю md4qt.</p>
@@ -324,6 +333,7 @@
         <p xml:lang="ia">Possibilitate de ordinar notas per data de ultime modification:  Gratias a Akash Kumar</p>
         <p xml:lang="it">Possibilità di ordinare le note per data di ultima modifica: grazie ad Akash Kumar</p>
         <p xml:lang="ka">შენიშვნების ბოლო ცვლილების თარიღით დალაგების შესაძლებლობა: მადლობა აკაშ კუმარს</p>
+        <p xml:lang="lv">Iespēja kārtot piezīmes pēc pēdējās mainīšanas datuma. Paldies Akash Kumar</p>
         <p xml:lang="nl">Mogelijkheid om notities te sorteren op datum van laatste wijziging: met dank aan Akash Kumar</p>
         <p xml:lang="pt-BR">Possibilidade de ordenar notas pela última data de modificação: Graças ao Akash Kumar</p>
         <p xml:lang="ru">Возможность сортировки заметок по дате последнего изменения: спасибо Akash Kumar</p>
@@ -345,6 +355,7 @@
         <p xml:lang="ia">Possibilitate de trahar un circulo e un quadrato perfecte:  Gratias a Akash Kumar.</p>
         <p xml:lang="it">Possibilità di disegnare cerchi e quadrati perfetti: grazie ad Akash Kumar</p>
         <p xml:lang="ka">სრულყოფილი წრისა და კვადრატის დახატვის შესაძლებლობა: მადლობა აკაშ კუმარს</p>
+        <p xml:lang="lv">Iespēja zīmēt perfektu apli un kvadrātu. Paldies Akash Kumar</p>
         <p xml:lang="nl">Mogelijkheid om een ​​perfecte cirkel en een perfect vierkant te tekenen: met dank aan Akash Kumar</p>
         <p xml:lang="pt-BR">Possibilidade de desenhar círculos e quadrados perfeitos: Graças ao Akash Kumar</p>
         <p xml:lang="ru">Возможность рисовать идеальный круг и квадрат: спасибо Akash Kumar</p>
@@ -367,6 +378,7 @@
         <p xml:lang="ia">Varie correctiones de parve faltas e melioramentos.</p>
         <p xml:lang="it">Varie piccole correzioni di bug e miglioramenti.</p>
         <p xml:lang="ka">გასწორდა სხვადასხვა პატარა შეცდომები.</p>
+        <p xml:lang="lv">Dažādi nelielu kļūdu labojumi un uzlabojumi.</p>
         <p xml:lang="nl">Verschillende en kleine reparaties van fouten en verbeteringen.</p>
         <p xml:lang="pt-BR">Correções de vários pequenos bugs e melhorias.</p>
         <p xml:lang="ru">Различные исправления мелких ошибок и улучшения.</p>
@@ -393,6 +405,7 @@
         <p xml:lang="ia">Version de corriger faltas (bug):</p>
         <p xml:lang="it">Versione di correzione dei bug:</p>
         <p xml:lang="ka">შეცდომების გასწორების ვერსია:</p>
+        <p xml:lang="lv">Kļūdu labojumu laidiens:</p>
         <p xml:lang="nl">Uitgave met reparaties van fouten:</p>
         <p xml:lang="pt-BR">Lançamento de correção de bugs:</p>
         <p xml:lang="ru">Выпуск с исправлением ошибок:</p>
@@ -415,6 +428,7 @@
           <li xml:lang="ia">Corrige grosse problema con le pagina de pintar</li>
           <li xml:lang="it">Risolve il problema principale con la pagina di pittura</li>
           <li xml:lang="ka">გასწორდა დიდი პრობლემა გვერდის დახატვასთან</li>
+          <li xml:lang="lv">Novērsta būtiska problēma zīmēšanas lapā</li>
           <li xml:lang="nl">Een groot probleem met de schilderpagina is opgelost</li>
           <li xml:lang="pt-BR">Corrigido problema grave na página de pintura</li>
           <li xml:lang="ru">Исправление серьёзной проблемы на странице рисования</li>
@@ -436,6 +450,7 @@
           <li xml:lang="ia">Corrige le vista preliminar que va in bloco quando le app perde le foco</li>
           <li xml:lang="it">Corregge l'anteprima che diventa nera quando l'applicazione non è in primo piano</li>
           <li xml:lang="ka">გასწორდა მინიატურის გაშავება აპიდან ფოკუსის გადატანისას</li>
+          <li xml:lang="lv">Novērsts, ka priekšskatījums kļūst melns, kad lietotne zaudē fokusu</li>
           <li xml:lang="nl">Het probleem is opgelost dat de preview zwart wordt wanneer de toepassing de focus verliest</li>
           <li xml:lang="pt-BR">Corrigido o problema da pré-visualização ficar preta quando o aplicativo perde o foco</li>
           <li xml:lang="ru">Исправление почернения предпросмотра при потере приложением фокуса</li>
@@ -457,6 +472,7 @@
           <li xml:lang="ia">Pincia le auto intentation</li>
           <li xml:lang="it">Modifica il rientro automatico</li>
           <li xml:lang="ka">ოდნავ გასწორდა ავტოსწორება</li>
+          <li xml:lang="lv">Pielāgota automātiskā atkāpe</li>
           <li xml:lang="nl">Pas het automatische inspringen aan</li>
           <li xml:lang="pt-BR">Ajuste do recuo automático</li>
           <li xml:lang="ru">Доработка автоматического отступа</li>
@@ -484,6 +500,7 @@
         <p xml:lang="ia">Version de corriger faltas (bug):</p>
         <p xml:lang="it">Versione di correzione dei bug:</p>
         <p xml:lang="ka">შეცდომების გასწორების ვერსია:</p>
+        <p xml:lang="lv">Kļūdu labojumu laidiens:</p>
         <p xml:lang="nl">Uitgave met reparaties van fouten:</p>
         <p xml:lang="pt-BR">Lançamento de correção de bugs:</p>
         <p xml:lang="ru">Выпуск с исправлением ошибок:</p>
@@ -506,6 +523,7 @@
           <li xml:lang="ia">Actualisa md4gt (corrige grosse problema)</li>
           <li xml:lang="it">Aggiorna md4qt (corregge un problema importante)</li>
           <li xml:lang="ka">განახლდა md4qt (გასწორდა დიდი პრობლემა)</li>
+          <li xml:lang="lv">Atjaunināts md4qt (novērsta būtiska problēma)</li>
           <li xml:lang="nl">werk md4qt bij (grote fout opgelost)</li>
           <li xml:lang="pt-BR">Atualizado do md4qt (correção de problema grave)</li>
           <li xml:lang="ru">Обновление md4qt (исправление серьёзной ошибки)</li>
@@ -527,6 +545,7 @@
           <li xml:lang="ia">Corrige grosse problema de evidentiare de editor</li>
           <li xml:lang="it">Corregge il problema principale di evidenziazione dell'editor</li>
           <li xml:lang="ka">გასწორდა დიდი პრობლემა რედაქტორში გამოკვეთასთან</li>
+          <li xml:lang="lv">Novērsta būtiska redaktora izcelšanas problēma</li>
           <li xml:lang="nl">Een belangrijk probleem op met het accentueren van tekst in de bewerker is opgelost</li>
           <li xml:lang="pt-BR">Correção de problema grave de destaque no editor</li>
           <li xml:lang="ru">Исправление серьёзной проблемы с подсветкой в редакторе</li>
@@ -548,6 +567,7 @@
           <li xml:lang="ia">Meliora characteristica de "auto listar"</li>
           <li xml:lang="it">Migliora la funzionalità «elenco automatico»</li>
           <li xml:lang="ka">გაუმჯობესდა ფუნქცია "ავტოჩამოთვლა"</li>
+          <li xml:lang="lv">Uzlabota „automātiskā saraksta“ iespēja</li>
           <li xml:lang="nl">Verbeter de functie "automatische lijst"</li>
           <li xml:lang="pt-BR">Melhoria na funcionalidade de "lista automática"</li>
           <li xml:lang="ru">Улучшение функции автоматического списка</li>
@@ -575,6 +595,7 @@
         <p xml:lang="ia">Version de corriger faltas (bug):</p>
         <p xml:lang="it">Versione di correzione dei bug:</p>
         <p xml:lang="ka">შეცდომების გასწორების ვერსია:</p>
+        <p xml:lang="lv">Kļūdu labojumu laidiens:</p>
         <p xml:lang="nl">Uitgave met reparaties van fouten:</p>
         <p xml:lang="pt-BR">Lançamento de correção de bugs:</p>
         <p xml:lang="ru">Выпуск с исправлением ошибок:</p>
@@ -597,6 +618,7 @@
           <li xml:lang="ia">Corrige elementos que move adossier radice (root)</li>
           <li xml:lang="it">Correggi gli elementi spostati nella cartella radice</li>
           <li xml:lang="ka">გასწორდა ელემენტების გადატანა ძირითად საქაღალდეში</li>
+          <li xml:lang="lv">Labota vienumu pārvietošana uz saknes mapi</li>
           <li xml:lang="nl">Items verplaatsen naar de hoofdmap opgelost</li>
           <li xml:lang="pt-BR">Correção da movimentação de itens para a pasta raiz</li>
           <li xml:lang="ru">Исправление перемещения элементов в корневую папку</li>
@@ -619,6 +641,7 @@
           <li xml:lang="ia">Corrige ordinar de elementos</li>
           <li xml:lang="it">Corregge l'ordinamento degli elementi</li>
           <li xml:lang="ka">გასწორდა ელემენტების დალაგება</li>
+          <li xml:lang="lv">Labota vienumu kārtošana</li>
           <li xml:lang="nl">Items sorteren opgelost</li>
           <li xml:lang="pt-BR">Correção da ordenação de itens</li>
           <li xml:lang="ru">Исправление сортировки элементов</li>
@@ -640,6 +663,7 @@
           <li xml:lang="ia">Cambia subscript delim a `--`</li>
           <li xml:lang="it">Cambia il delimitatore dell'indice in `--`</li>
           <li xml:lang="ka">ქვესკრიპტის გამყოფის შეცვლა სიმბოლოზე `--`</li>
+          <li xml:lang="lv">Apakšraksta norobežotājs nomainīts uz `--`</li>
           <li xml:lang="nl">Wijzig de subscript delim naar `--`</li>
           <li xml:lang="pt-BR">Alteração do delimitador de subscrito para `--`</li>
           <li xml:lang="ru">Изменение разделителя нижнего индекса на `--`</li>
@@ -661,6 +685,7 @@
           <li xml:lang="ia">Actualisa md4gt (corrige grosse e parve problemas)</li>
           <li xml:lang="it">Aggiorna md4qt (corregge problemi minori e maggiori)</li>
           <li xml:lang="ka">განახლდა md4qt (გასწორდა დიდი და პატარა პრობლემები)</li>
+          <li xml:lang="lv">Atjaunināts md4qt (novērstas nelielas un būtiskas problēmas)</li>
           <li xml:lang="nl">Werk md4qt bij (verhelpt kleine en grote problemen)</li>
           <li xml:lang="pt-BR">Atualização do md4qt (correção de problemas menores e maiores)</li>
           <li xml:lang="ru">Обновление md4qt (исправление мелких и серьёзных ошибок)</li>
@@ -683,6 +708,7 @@
           <li xml:lang="ia">Varie correctiones de parve faltas</li>
           <li xml:lang="it">Varie piccole correzioni di bug</li>
           <li xml:lang="ka">გასწორდა სხვადასხვა პატარა შეცდომები</li>
+          <li xml:lang="lv">Dažādi nelielu kļūdu labojumi</li>
           <li xml:lang="nl">Verschillende en kleine reparaties van fouten</li>
           <li xml:lang="pt-BR">Correções de vários pequenos bugs</li>
           <li xml:lang="ru">Различные исправления мелких ошибок</li>
@@ -710,6 +736,7 @@
         <p xml:lang="ia">Version de corriger faltas (bug):</p>
         <p xml:lang="it">Versione di correzione dei bug:</p>
         <p xml:lang="ka">შეცდომების გასწორების ვერსია:</p>
+        <p xml:lang="lv">Kļūdu labojumu laidiens:</p>
         <p xml:lang="nl">Uitgave met reparaties van fouten:</p>
         <p xml:lang="pt-BR">Lançamento de correção de bugs:</p>
         <p xml:lang="ru">Выпуск с исправлением ошибок:</p>
@@ -733,6 +760,7 @@
           <li xml:lang="ia">Corrige fracasso quando on dele notas</li>
           <li xml:lang="it">Corregge l'arresto anomalo durante l'eliminazione di una nota</li>
           <li xml:lang="ka">გასწორდა ავარიული დასრულება შენიშვნის წაშლისას</li>
+          <li xml:lang="lv">Novērsta avārija, dzēšot piezīmi</li>
           <li xml:lang="nl">Crash repareren bij verwijderen van notitie</li>
           <li xml:lang="pt-BR">Correção do problema que ocorria ao excluir uma nota</li>
           <li xml:lang="ru">Исправление аварийного завершения при удалении заметки</li>
@@ -754,6 +782,7 @@
           <li xml:lang="ia">Corrige problema de percurso quando movente nota</li>
           <li xml:lang="it">Corregge il problema del percorso durante lo spostamento di una nota</li>
           <li xml:lang="ka">გასწორდა ბილიკის პრობლემა შენიშვნის გადატანისას</li>
+          <li xml:lang="lv">Novērsta ceļa problēma, pārvietojot piezīmi</li>
           <li xml:lang="nl">Los het padprobleem op bij het verplaatsen van een notitie</li>
           <li xml:lang="pt-BR">Correção do problema de caminho ao mover notas</li>
           <li xml:lang="ru">Исправление проблемы с путём при перемещении заметки</li>
@@ -775,6 +804,7 @@
           <li xml:lang="ia">Non crea file de defacer (agenda) a minus que necessari</li>
           <li xml:lang="it">Non crea un file todo a meno che non sia necessario</li>
           <li xml:lang="ka">ფაილი todo არ შეიქმნება, თუ ეს აუცილებელი არაა</li>
+          <li xml:lang="lv">Uzdevumu datne netiek veidota, ja tā nav vajadzīga</li>
           <li xml:lang="nl">Maak geen takenlijst aan, tenzij dit noodzakelijk is</li>
           <li xml:lang="pt-BR">Não criar um arquivo de tarefas a menos que seja necessário</li>
           <li xml:lang="ru">Создание файла задач только при необходимости</li>
@@ -796,6 +826,7 @@
           <li xml:lang="ia">Alinea stilo de ExpandingFormSwitch a stilo de FormSwitchDelegate</li>
           <li xml:lang="it">Allinea lo stile ExpandingFormSwitch allo stile FormSwitchDelegate</li>
           <li xml:lang="ka">ExpandingFormSwitch სტილის სწორება FormSwitchDelegate სტილთან</li>
+          <li xml:lang="lv">ExpandingFormSwitch stils salāgots ar FormSwitchDelegate stilu</li>
           <li xml:lang="nl">Lijn de stijl van ExpandingFormSwitch uit met de stijl van FormSwitchDelegate</li>
           <li xml:lang="pt-BR">Alinhar estilo ExpandingFormSwitch ao estilo FormSwitchDelegate</li>
           <li xml:lang="ru">Приведение оформления ExpandingFormSwitch в соответствие с оформлением FormSwitchDelegate</li>
@@ -817,6 +848,7 @@
           <li xml:lang="ia">Meliora designo de dialogo de mover</li>
           <li xml:lang="it">Migliora l'aspetto della finestra di spostamento</li>
           <li xml:lang="ka">გაუმჯობესდა გადატანის დიალოგის დიზაინი</li>
+          <li xml:lang="lv">Uzlabots pārvietošanas dialoglodziņa dizains</li>
           <li xml:lang="nl">Verbeter het ontwerp van de verplaatsingsdialoog</li>
           <li xml:lang="pt-BR">Melhorias no design da caixa de diálogo de movimentação</li>
           <li xml:lang="ru">Улучшение оформления диалогового окна перемещения</li>
@@ -838,6 +870,7 @@
           <li xml:lang="ia">Adde entratas de cheatsheet per extender syntaxe</li>
           <li xml:lang="it">Aggiunge le voci di promemoria per estendere la sintassi</li>
           <li xml:lang="ka">დაემატა ჩიტების სიის ჩანაწერები გაფართოებული სინტაქსისთვის</li>
+          <li xml:lang="lv">Ātrajai uzziņai pievienoti ieraksti par paplašināto sintaksi</li>
           <li xml:lang="nl">Voeg spiekbriefvermeldingen toe voor het uitbreiden van de syntaxis</li>
           <li xml:lang="pt-BR">Adicionadas entradas de referência rápida para extensão de sintaxe</li>
           <li xml:lang="ru">Добавление в шпаргалку записей о расширенном синтаксисе</li>
@@ -860,6 +893,7 @@
           <li xml:lang="ia">Actualisa md4qt</li>
           <li xml:lang="it">Aggiorna md4qt</li>
           <li xml:lang="ka">md4qt-ის განახლება</li>
+          <li xml:lang="lv">Atjaunināts md4qt</li>
           <li xml:lang="nl">werk md4qt bij</li>
           <li xml:lang="pt-BR">Atualização do md4qt</li>
           <li xml:lang="ru">Обновление md4qt</li>
@@ -887,6 +921,7 @@
         <p xml:lang="ia">Version de corriger faltas (bug):</p>
         <p xml:lang="it">Versione di correzione dei bug:</p>
         <p xml:lang="ka">შეცდომების გასწორების ვერსია:</p>
+        <p xml:lang="lv">Kļūdu labojumu laidiens:</p>
         <p xml:lang="nl">Uitgave met reparaties van fouten:</p>
         <p xml:lang="pt-BR">Lançamento de correção de bugs:</p>
         <p xml:lang="ru">Выпуск с исправлением ошибок:</p>
@@ -909,6 +944,7 @@
           <li xml:lang="ia">Remove le exigentia per le nomine de immagazinage (nonplus necessari esser "klevernotes")</li>
           <li xml:lang="it">Rimuove il requisito per il nome dell'archivio (non deve più essere «klevernotes»)</li>
           <li xml:lang="ka">არარაა მოთხოვნა საცავის სახელისთვის (აუცილებელი აღარაა, ერქვას "klevernotes")</li>
+          <li xml:lang="lv">Noņemta prasība krātuves nosaukumam (tam vairs nav jābūt „klevernotes“)</li>
           <li xml:lang="nl">Verwijder het vereiste voor de opslagnaam (hoeft niet langer "klevernotes" te zijn)</li>
           <li xml:lang="pt-BR">Remoção da exigência do nome de armazenamento (não precisa mais ser "klevernotes")</li>
           <li xml:lang="ru">Отмена требования к имени хранилища (больше не обязательно «klevernotes»)</li>
@@ -930,6 +966,7 @@
           <li xml:lang="ia">Corrige problema de rendering de bloco de codice con etiquetta HTML</li>
           <li xml:lang="it">Corregge il problema di rendering del blocco di codice con il tag HTML</li>
           <li xml:lang="ka">გასწორდა კოდის ბლოკის რენდერის პრობლემა HTML ჭდესტან</li>
+          <li xml:lang="lv">Novērsta koda bloka attēlošanas problēma ar HTML birku</li>
           <li xml:lang="nl">Los het weergaveprobleem van het codeblok met de HTML-tag op</li>
           <li xml:lang="pt-BR">Correção do problema de renderização de bloco de código com tag HTML</li>
           <li xml:lang="ru">Исправление проблемы с отрисовкой блока кода с тегом HTML</li>
@@ -951,6 +988,7 @@
           <li xml:lang="ia">Corrige salveguardar de agenda (cosas de facer)</li>
           <li xml:lang="it">Corregge il salvataggio delle cose da fare</li>
           <li xml:lang="ka">გასწორდა გეგმების შენახვა</li>
+          <li xml:lang="lv">Labota uzdevumu saglabāšana</li>
           <li xml:lang="nl">Oplossing voor het opslaan van taken</li>
           <li xml:lang="pt-BR">Correção do salvamento de tarefas</li>
           <li xml:lang="ru">Исправление сохранения задач</li>
@@ -972,6 +1010,7 @@
           <li xml:lang="ia">Permitte que elementos sia movite al radice de immagazinage</li>
           <li xml:lang="it">Consente lo spostamento degli elementi nella radice di archiviazione</li>
           <li xml:lang="ka">ელემენტების საცავის ძირითად საქაღალდეში გადატანის დაშვება</li>
+          <li xml:lang="lv">Ļauts vienumus pārvietot uz krātuves sakni</li>
           <li xml:lang="nl">Sta toe dat items naar de hoofdmap van de opslag worden verplaatst</li>
           <li xml:lang="pt-BR">Permitir que os itens sejam movidos para a raiz de armazenamento</li>
           <li xml:lang="ru">Разрешение перемещения элементов в корень хранилища</li>
@@ -999,6 +1038,7 @@
         <p xml:lang="ia">Que es de novo:</p>
         <p xml:lang="it">Cosa c'è di nuovo:</p>
         <p xml:lang="ka">სიახლეები:</p>
+        <p xml:lang="lv">Jaunumi:</p>
         <p xml:lang="nl">Wat is nieuw:</p>
         <p xml:lang="pt-BR">O que há de novo:</p>
         <p xml:lang="ru">Что нового:</p>
@@ -1021,6 +1061,7 @@
           <li xml:lang="ia">Nove structura de fileque reflecte perfectemente lo que tu vide in barr  lateral. E le possibilitate a cambiar lecolor e leicone de cata elementos.</li>
           <li xml:lang="it">Nuova struttura dei file che riflette perfettamente ciò che vedi nella barra laterale. E la possibilità di cambiare il colore e l'icona di ogni elemento.</li>
           <li xml:lang="ka">ახალი ფაილის სტრუქტურა, რომელიც კარგად ასახავს, რას ხედავთ გვერდით პანელში და შესაძლებლობა, თითოეული ელემენტის ფერი და ხატულა შეცვალოთ.</li>
+          <li xml:lang="lv">Jauna datņu struktūra, kas precīzi atspoguļo sānjoslā redzamo. Un iespēja mainīt katra vienuma krāsu un ikonu.</li>
           <li xml:lang="nl">Nieuwe bestandsstructuur die perfect aansluit op wat u in de zijbalk ziet. En de mogelijkheid om de kleur en het pictogram van elk item te wijzigen.</li>
           <li xml:lang="pt-BR">Nova estrutura de arquivos que reflete perfeitamente o que você vê na barra lateral. E a possibilidade de alterar a cor e o ícone de cada item.</li>
           <li xml:lang="ru">Новая структура файлов, которая полностью отражает содержимое боковой панели. А также возможность изменения цвета и значка каждого элемента.</li>
@@ -1042,6 +1083,7 @@
           <li xml:lang="ia">Nove pagina de designar con plus characteristicas</li>
           <li xml:lang="it">Nuova pagina di disegno con più funzionalità</li>
           <li xml:lang="ka">ახალი ხატვის გვერდი მეტი ფუნქციით</li>
+          <li xml:lang="lv">Jauna zīmēšanas lapa ar vairāk iespējām</li>
           <li xml:lang="nl">Nieuwe tekenpagina met meer functies</li>
           <li xml:lang="pt-BR">Nova página de desenho com mais funcionalidades</li>
           <li xml:lang="ru">Новая страница рисования с расширенными возможностями</li>
@@ -1063,6 +1105,7 @@
           <li xml:lang="ia">Button decopiar intra bloco de codice</li>
           <li xml:lang="it">Copia il pulsante all'interno del blocco di codice</li>
           <li xml:lang="ka">კოპირების ღილაკი კოდის ბლოკში</li>
+          <li xml:lang="lv">Kopēšanas poga koda blokā</li>
           <li xml:lang="nl">Kopieerknop binnen het codeblok</li>
           <li xml:lang="pt-BR">Botão de copiar dentro do bloco de código</li>
           <li xml:lang="ru">Кнопка копирования внутри блока кода</li>
@@ -1084,6 +1127,7 @@
           <li xml:lang="ia">Nove barra de button percommutar inter nota e agenda (todos)</li>
           <li xml:lang="it">Nuova barra inferiore per passare da note a cose da fare</li>
           <li xml:lang="ka">ახალი ქვედა პანელი შენიშვნებსა და გგეგმებს შორის გადასართავად</li>
+          <li xml:lang="lv">Jauna apakšējā josla pārslēgšanai starp piezīmi un uzdevumiem</li>
           <li xml:lang="nl">Nieuwe onderste balk om te schakelen tussen notities en taken</li>
           <li xml:lang="pt-BR">Nova barra inferior para alternar entre notas e tarefas</li>
           <li xml:lang="ru">Новая нижняя панель для переключения между заметками и списками задач</li>
@@ -1105,6 +1149,7 @@
           <li xml:lang="ia">Meliorate animation de commutar de pagina</li>
           <li xml:lang="it">Animazione di cambio pagina migliorata</li>
           <li xml:lang="ka">გაუმჯობესდა გვერდის გადართვის ანიმაცია</li>
+          <li xml:lang="lv">Uzlabota lapu pārslēgšanas animācija</li>
           <li xml:lang="nl">Verbeterde animatie voor het wisselen van pagina's</li>
           <li xml:lang="pt-BR">Animação de troca de páginas aprimorada</li>
           <li xml:lang="ru">Улучшенная анимация переключения страниц</li>
@@ -1128,6 +1173,7 @@
         <p xml:lang="ia">Correctiones de falta includente ma non limitate a:</p>
         <p xml:lang="it">Correzioni di bug tra cui, a titolo esemplificativo ma non esaustivo:</p>
         <p xml:lang="ka">შეცდომების გასწორება შეიცავს, მაგრამ არა მხოლოდ:</p>
+        <p xml:lang="lv">Kļūdu labojumi, tostarp, bet ne tikai:</p>
         <p xml:lang="nl">Reparaties van fouten, waaronder maar niet beperkt tot:</p>
         <p xml:lang="pt-BR">Correções de bugs, incluindo, entre outros:</p>
         <p xml:lang="ru">Исправление ошибок, включая, помимо прочего:</p>
@@ -1150,6 +1196,7 @@
           <li xml:lang="ia">Pressar V sin ulle modificator durante que il ha un image in le area de transferentia nihil face (como il deberea)</li>
           <li xml:lang="it">Premendo V senza alcun modificatore, mentre si ha un'immagine negli appunti non succede nulla (come dovrebbe)</li>
           <li xml:lang="ka">V-ის დაჭერა მოდიფიკატორის გარეშე მაშინ, როცა ბუფერში გამოსახულებაა, არაფერს იზამს (როგორც უნდა აკეთებდეს)</li>
+          <li xml:lang="lv">Nospiežot V bez modifikatora, kad starpliktuvē ir attēls, nekas nenotiek (kā tam jābūt)</li>
           <li xml:lang="nl">Als je zonder modificatietoets op V drukt terwijl er een afbeelding in het klembord staat, gebeurt er niets (zoals het zou moten)</li>
           <li xml:lang="pt-BR">Pressionar V sem nenhuma tecla modificadora enquanto há uma imagem na área de transferência não faz nada (como deveria)</li>
           <li xml:lang="ru">Нажатие клавиши V без модификаторов при наличии изображения в буфере обмена ничего не делает (как и должно)</li>
@@ -1171,6 +1218,7 @@
           <li xml:lang="ia">Preveni nomunar un elemento con un '/' proque il creerea un directorio</li>
           <li xml:lang="it">Impedisce di nominare un elemento con '/' poiché creerebbe una cartella</li>
           <li xml:lang="ka">'/'-ის შემცველი ელემენტის შექმნის აკრძალვა, რადგან ის საქაღალდეს შექმნიდა</li>
+          <li xml:lang="lv">Novērsta vienumu nosaukšana ar „/“, jo tas izveidotu mapi</li>
           <li xml:lang="nl">Vermijd het benoemen van items met een '/' omdat dit een map zou creëren</li>
           <li xml:lang="pt-BR">Impedir nomear itens com uma barra ('/'), pois isso criaria um diretório</li>
           <li xml:lang="ru">Запрет использования символа «/» в имени элемента, поскольку это приведёт к созданию каталога</li>
@@ -1193,6 +1241,7 @@
           <li xml:lang="ia">Varie problemas de rendering</li>
           <li xml:lang="it">Vari problemi di rendering</li>
           <li xml:lang="ka">რენდერის სხვადასხვა პრობლემები</li>
+          <li xml:lang="lv">Dažādas attēlošanas problēmas</li>
           <li xml:lang="nl">Diverse weergaveproblemen</li>
           <li xml:lang="pt-BR">Vários problemas de renderização</li>
           <li xml:lang="ru">Различные проблемы с отрисовкой</li>
@@ -1224,6 +1273,7 @@
         <p xml:lang="ia">KleverNotes 1.1.0 es finalmente disponibile! KleverNotes es le app prender notas de stilo Markdown ab KDE. Per 3 menses, io ha laborate dur per adder nove characteristicas meliorante le app e corrigente alcun faltas.t</p>
         <p xml:lang="it">KleverNotes 1.1.0 è finalmente disponibile! KleverNotes è l'applicazione Markdown per prendere appunti di KDE. Per 3 mesi ho lavorato duramente per aggiungere nuove funzionalità, migliorare l'applicazione e correggere alcuni bug.</p>
         <p xml:lang="ka">როგორც იქნა, KleverNotes 1.1.0 აქაა! KleverNotes წარმოადგენს Markdown-ის შენიშვნების ჩასაწერ პროგრამას KDE-ისგან. სამი თვის განმავლობაში მე ვმუშაობდი, რომ დამემატებინა ახალი ფუნქციები და ამავე დროს გამეუმჯობესებინა აპი და გამესწორებინა შეცდომები.</p>
+        <p xml:lang="lv">Beidzot ir pieejama KleverNotes 1.1.0! KleverNotes ir KDE Markdown piezīmju lietotne. Trīs mēnešus ritēja cītīgs darbs, lai pievienotu jaunas iespējas, uzlabotu lietotni un labotu dažas kļūdas.</p>
         <p xml:lang="nl">KleverNotes 1.1.0 is eindelijk beschikbaar! KleverNotes is de Markdown-notitie-toepassing van KDE. De afgelopen drie maanden heb ik hard gewerkt aan het toevoegen van nieuwe functies, het verbeteren van de toepassing en het oplossen van fouten.</p>
         <p xml:lang="pt-BR">O KleverNotes 1.1.0 está finalmente disponível! O KleverNotes é o aplicativo de anotações em Markdown do KDE. Durante 3 meses, trabalhei arduamente para adicionar novas funcionalidades, aprimorar o aplicativo e corrigir alguns bugs.</p>
         <p xml:lang="ru">Наконец-то выпущена версия KleverNotes 1.1.0! KleverNotes — приложение KDE для создания заметок в формате Markdown. В течение 3 месяцев велась работа над новыми возможностями, улучшением приложения и исправлением ошибок.</p>
@@ -1245,6 +1295,7 @@
         <p xml:lang="ia">Analysator syntactic de Klevernote ha essite commutate a md4qt:</p>
         <p xml:lang="it">Il parser KleverNotes è stato convertito in md4qt:</p>
         <p xml:lang="ka">KleverNotes-ის დამმუშავებელი გადართულია md4qt-ზე:</p>
+        <p xml:lang="lv">KleverNotes parsētājs nomainīts uz md4qt:</p>
         <p xml:lang="nl">De ontleder vsn de KleverNotes-parser is overgeschakeld naar md4qt:</p>
         <p xml:lang="pt-BR">O analisador sintático do KleverNotes foi alterado para md4qt:</p>
         <p xml:lang="ru">В KleverNotes анализатор синтаксиса заменён на md4qt:</p>
@@ -1266,6 +1317,7 @@
         <p xml:lang="ia">md4qt es un bibliotheca de C++ de sol capite C++ per analysar Markdown.</p>
         <p xml:lang="it">md4qt è una libreria C++ header-only per l'analisi del Markdown.</p>
         <p xml:lang="ka">md4qt მხოლოდ-თავსართიანი C++ ბიბლიოთეკაა Markdown-ის დასამუშავებლად.</p>
+        <p xml:lang="lv">md4qt ir tikai galvenēs realizēta C++ bibliotēka Markdown parsēšanai.</p>
         <p xml:lang="nl">md4qt is een header-only C++-bibliotheek voor het ontleden van Markdown.</p>
         <p xml:lang="pt-BR">md4qt é uma biblioteca C++ composta apenas por arquivos de cabeçalho para analisar Markdown.</p>
         <p xml:lang="ru">md4qt — библиотека C++ для разбора Markdown, состоящая только из заголовочных файлов.</p>
@@ -1291,6 +1343,7 @@
         <p xml:lang="ia">md4qt supporta CommonMark 0.31.2 Spec, e alcun extensiones de GitHub, tal como tables, footnotes, tasks lists, strikethroughs, LaTeX Math injections, GitHub's autolinks.</p>
         <p xml:lang="it">md4qt supporta CommonMark 0.31.2 Spec e alcune estensioni GitHub, come tabelle, note a piè di pagina, elenchi di attività, barrature, iniezioni di LaTeX Math e collegamenti automatici di GitHub.</p>
         <p xml:lang="ka">md4qt-ს აქვს CommonMark 0.31.2 სპეციფიკაციის და ზოგიერთი GitHub-ის გაფართოების, როგორიცაა ცხრილების, ქვედა კოლონტიტულის, ამოცანების სიის, ხაზის გადასმის, LaTeX-ის მათემატიკური ფუნქციები და GitHub-ის ავტობმულების მხარდაჭერა.</p>
+        <p xml:lang="lv">md4qt atbalsta CommonMark 0.31.2 specifikāciju un dažus GitHub paplašinājumus, piemēram, tabulas, vēres, uzdevumu sarakstus, pārsvītrojumus, LaTeX matemātikas ievietojumus, GitHub automātiskās saites.</p>
         <p xml:lang="nl">md4qt ondersteunt CommonMark 0.31.2 Spec en enkele GitHub-extensies, zoals tabellen, voetnoten, takenlijsten, doorhalen, LaTeX Math-injecties en GitHub's autolinks.</p>
         <p xml:lang="pt-BR">O md4qt é compatível com a especificação CommonMark 0.31.2 e com algumas extensões do GitHub, como tabelas, notas de rodapé, listas de tarefas, tachados, injeções de fórmulas matemáticas LaTeX e links automáticos do GitHub.</p>
         <p xml:lang="ru">md4qt поддерживает спецификацию CommonMark 0.31.2 и некоторые расширения GitHub, такие как таблицы, сноски, списки задач, зачёркнутый текст, вставки математических формул LaTeX и автоссылки GitHub.</p>
@@ -1312,6 +1365,7 @@
         <p xml:lang="ia">Il es rapide, replicabile, personalisabile e facile a usar.  Un combination perfecte!</p>
         <p xml:lang="it">È veloce, affidabile, personalizzabile e facile da usare. Un abbinamento perfetto!</p>
         <p xml:lang="ka">ის სწრაფი, მორგებადი და იოლი გამოსაყენებელია. განა ეს გადასარევი არაა?!</p>
+        <p xml:lang="lv">Tā ir ātra, uzticama, pielāgojama un viegli lietojama. Ideāli piemērota!</p>
         <p xml:lang="nl">Het is snel, reproduceerbaar, aanpasbaar en gebruiksvriendelijk. Een perfecte match!</p>
         <p xml:lang="pt-BR">É rápido, confiável, personalizável e fácil de usar. Uma combinação perfeita!</p>
         <p xml:lang="ru">Быстрый, надёжный, настраиваемый и простой в использовании. Идеальный выбор!</p>
@@ -1333,6 +1387,7 @@
         <p xml:lang="ia">Lebarra de instrumento es ora plus precise per remover specific etiquettas de Markdown ma anque per applicar los.</p>
         <p xml:lang="it">La barra degli strumenti è ora più precisa per rimuovere specifici tag Markdown, ma anche per applicarli.</p>
         <p xml:lang="ka">ხელსაწყოთა პანელი ახლა უფრო ზუსტია არა მხოლოდ მითითებული Markdown-ის ჭდეების წაშლაში, არამედ მათ ჩასმაშიც.</p>
+        <p xml:lang="lv">Rīkjosla tagad precīzāk noņem un lieto noteiktas Markdown birkas.</p>
         <p xml:lang="nl">De werkbalk is nu preciezer voor het verwijderen van specifieke Markdown-tags, maar ook voor het toevoegen ervan.</p>
         <p xml:lang="pt-BR">A barra de ferramentas agora oferece maior precisão não apenas para remover tags Markdown específicas, mas também para aplicá-las.</p>
         <p xml:lang="ru">Панель инструментов теперь точнее применяет и удаляет отдельные теги Markdown.</p>
@@ -1354,6 +1409,7 @@
         <p xml:lang="ia">In ultra, le barra de instrumento nunc te monstra qual etiquettas es ja applicate al texto sub le cursor o al texto selectionate.</p>
         <p xml:lang="it">Inoltre, la barra degli strumenti ora mostra quali tag sono già applicati al testo sotto il cursore o al testo selezionato.</p>
         <p xml:lang="ka">კიდევ ხელსაწყოთა პანელი ახლა გაჩვენებთ, რომელი ჭდეებია უკვე გამოყენებული ტექსტზე კურსორის ქვეშ, ან მონიშნულ ტექსტზე.</p>
+        <p xml:lang="lv">Turklāt rīkjosla tagad rāda, kuras birkas jau ir lietotas tekstam zem kursora vai atlasītajam tekstam.</p>
         <p xml:lang="nl">Bovendien laat de werkbalk nu zien welke tags al zijn toegepast op de tekst onder de cursor of op de geselecteerde tekst.</p>
         <p xml:lang="pt-BR">Além disso, a barra de ferramentas agora mostra quais tags já estão aplicadas ao texto sob o cursor ou ao texto selecionado.</p>
         <p xml:lang="ru">Кроме того, панель инструментов теперь показывает, какие теги уже применены к тексту под курсором или к выделенному тексту.</p>
@@ -1380,6 +1436,7 @@
         <p xml:lang="ia">Le editor ha ganiate tamben alcun characteristicas interessante. Supporto de tab/untab de bloco e addition automatic de elementos de lista es nunc plus confidente, ma tu ora ha anque le habilitate a adder un interruption de html ante un nove linea con `Shift + Enter` o un regula horizontal usante Alt + Enter`. </p>
         <p xml:lang="it">L'editor ha anche acquisito alcune interessanti funzionalità. Il supporto la riduzione o l'aumento del rientro dei blocchi e l'aggiunta automatica di elementi di elenco sono ora più affidabili, ma ora è anche possibile aggiungere un'interruzione HTML prima di una nuova riga con `Maiusc + Invio` o un righello orizzontale con `Alt + Invio`.</p>
         <p xml:lang="ka">რედაქტორმა ასევე შეიძინა რამდენიმე საინტერესო ფუნქცია. tab/untab-ის დაბლოკვის მხარდაჭერა და სიის ელემენტების ავტომატური დამატება ახლა უფრო სანდოა, მაგრამ ახლა ასევე გაქვთ შესაძლებლობა, დაამატოთ html შეწყვეტა ახალ ხაზამდე ღილაკებით 'Shift + Enter', ან ჰორიზონტალურ სახაზავი ღილაკებით 'Alt + Enter'.</p>
+        <p xml:lang="lv">Arī redaktors ieguvis dažas interesantas iespējas. Bloku atkāpju palielināšanas/samazināšanas atbalsts un automātiska saraksta vienumu pievienošana tagad ir uzticamāki, turklāt tagad pirms jaunas rindas var pievienot HTML rindas pārtraukumu ar `Shift + Enter` vai horizontālu līniju ar `Alt + Enter`.</p>
         <p xml:lang="nl">De bewerker heeft ook een aantal interessante nieuwe functies gekregen. De ondersteuning voor tab- en untab-blokken en het automatisch toevoegen van lijstitems is nu betrouwbaarder, maar je kunt nu ook een HTML-regeleinde invoegen vóór een nieuwe regel met `Shift + Enter` of een horizontale liniaal met `Alt + Enter`.</p>
         <p xml:lang="pt-BR">O editor também ganhou alguns recursos interessantes. O suporte para tabulação/destabulação de blocos e a adição automática de itens de lista agora são mais confiáveis, mas você também tem a capacidade de adicionar uma quebra de linha HTML antes de uma nova linha com `Shift + Enter` ou uma régua horizontal usando `Alt + Enter`.</p>
         <p xml:lang="ru">В редакторе также появились интересные возможности. Поддержка отступа и снятия отступа для блоков и автоматическое добавление элементов списка теперь работают надёжнее, но появилась также возможность вставить разрыв HTML перед новой строкой с помощью `Shift + Enter` или горизонтальную линию с помощью `Alt + Enter`.</p>
@@ -1401,6 +1458,7 @@
           <li xml:lang="ia">Leanalysis syntactic (parsing) es ora facite sur un topico separate, assi analysar notas multe grande deberea esser ancora lisie!</li>
           <li xml:lang="it">L'analisi viene ora eseguita su un thread separato, quindi l'analisi di note molto grandi dovrebbe comunque procedere senza problemi!</li>
           <li xml:lang="ka">დამუშავება ახალა ცალკე ნაკადში ხდება, ამიტომ დიდი შენიშვნების დამუშავება მაინც შეუმჩნევლად მოხდება!</li>
+          <li xml:lang="lv">Parsēšana tagad notiek atsevišķā pavedienā, tāpēc arī ļoti lielu piezīmju parsēšanai vajadzētu ritēt gludi!</li>
           <li xml:lang="nl">Het ontleden gebeurt nu in een aparte thread, dus het ontleden van zeer grote notities zou nog steeds soepel moeten verlopen!</li>
           <li xml:lang="pt-BR">A análise sintática agora é feita em uma thread separada, portanto, analisar notas muito grandes ainda deve ocorrer sem problemas!</li>
           <li xml:lang="ru">Разбор теперь выполняется в отдельном потоке, поэтому разбор очень больших заметок по-прежнему будет плавным.</li>
@@ -1421,6 +1479,7 @@
           <li xml:lang="ia">Le rendering (rendition) es nunc dishabilitate si le vista preliminar es dishabilitate, salveguardante alcun ressources !</li>
           <li xml:lang="it">Ora il rendering è disabilitato se l'anteprima è disabilitata, risparmiando risorse!</li>
           <li xml:lang="ka">რენდერი ახლა გამოირთვება, თუ მინიატურა გამორთულია, რითიც ის რესურსებს დაზოგავს!</li>
+          <li xml:lang="lv">Ja priekšskatījums ir izslēgts, tagad izslēgta arī attēlošana, tā ietaupot resursus!</li>
           <li xml:lang="nl">Het renderen wordt nu uitgeschakeld als de preview is uitgeschakeld, waardoor er wat systeembronnen worden bespaard!</li>
           <li xml:lang="pt-BR">A renderização agora é desativada se a pré-visualização estiver desativada, economizando alguns recursos!</li>
           <li xml:lang="ru">Отрисовка теперь отключается, если отключён предпросмотр, — это экономит ресурсы.</li>
@@ -1441,6 +1500,7 @@
           <li xml:lang="ia">Usar le barra de instrumento ora addera o removera texto in un singule bloco de annular, non plus duple/triple `Ctrl+Z` per vader retro a tu previe stato.</li>
           <li xml:lang="it">Utilizzando la barra degli strumenti ora è possibile aggiungere o rimuovere testo in un unico blocco di annullamento, senza più bisogno di premere due o tre volte «Ctrl+Z» per tornare allo stato precedente.</li>
           <li xml:lang="ka">ხელსაწყოთა პანელის გამოყენებით ახლა ტექსტის დამატება და წაშლა ერთი გაუქმების ღილაკით შეგიძლიათ. წინა მდგომარეობაში დასაბრუნებლად ორმაგი/სამმაგი 'Ctrl+Z' საჭირო აღარაა.</li>
+          <li xml:lang="lv">Rīkjoslas lietošana tagad pievieno vai noņem tekstu vienā atsaukšanas blokā — vairs nav jāspiež divreiz/trīsreiz `Ctrl+Z`, lai atgrieztos iepriekšējā stāvoklī.</li>
           <li xml:lang="nl">Met de werkbalk kun u nu tekst toevoegen of verwijderen in één ongedaan maken-blok; u hoeft niet meer twee of drie keer op `Ctrl+Z` te drukken om terug te gaan naar de vorige status.</li>
           <li xml:lang="pt-BR">Agora, usar a barra de ferramentas permite adicionar ou remover texto em um único bloco de desfazer, sem precisar usar `Ctrl+Z` duas ou três vezes para voltar ao estado anterior.</li>
           <li xml:lang="ru">Теперь при использовании панели инструментов текст добавляется или удаляется одним шагом отмены — больше не нужно дважды или трижды нажимать `Ctrl+Z`, чтобы вернуться к предыдущему состоянию.</li>
@@ -1462,6 +1522,7 @@
         <p xml:lang="ia">Le editor ora ha le habilitate a esser "WYSIWYG".</p>
         <p xml:lang="it">L'editor ora può essere «WYSIWYG».</p>
         <p xml:lang="ka">რედაქტორს ახლა აქვს საშუალება, იყოს "WYSIWYG".</p>
+        <p xml:lang="lv">Redaktors tagad var darboties „WYSIWYG“ režīmā.</p>
         <p xml:lang="nl">De bewerker heeft nu de mogelijkheid om "WYSIWYG" te gebruiken.</p>
         <p xml:lang="pt-BR">O editor agora possui a capacidade de ser "WYSIWYG".</p>
         <p xml:lang="ru">Теперь редактор поддерживает режим WYSIWYG.</p>
@@ -1482,6 +1543,7 @@
         <p xml:lang="ia">Per definition, le etiquettas de markdown essera plus parve del resto del texto de un 50%, isto pote esser naturalmente modificate in le preferentias. </p>
         <p xml:lang="it">Per impostazione predefinita, i tag markdown saranno più piccoli del 50% rispetto al resto del testo; questa impostazione può ovviamente essere modificata.</p>
         <p xml:lang="ka">ნაგულისხმევად Markdown-ის ჭდეები დანარჩენ ტექსტზე 50%-ით პატარაა და ამისი შეცვლა რა თქმა უნდა, მორგების ფანჯრიდან შეგიძლიათ.</p>
+        <p xml:lang="lv">Pēc noklusējuma Markdown birkas būs par 50% mazākas nekā pārējais teksts; to, protams, var pielāgot iestatījumos.</p>
         <p xml:lang="nl">Standaard zijn de markdown-tags 50% kleiner dan de rest van de tekst. Dit kan uiteraard worden aangepast in de instellingen.</p>
         <p xml:lang="pt-BR">Por padrão, as tags Markdown serão 50% menores que o restante do texto, mas isso pode ser ajustado nas configurações.</p>
         <p xml:lang="ru">По умолчанию теги Markdown на 50 % меньше остального текста, это, разумеется, можно изменить в параметрах.</p>
@@ -1502,6 +1564,7 @@
         <p xml:lang="ia">Ille etiquettas reganiara lor grandor normal basate sur le position de cursor/ texto selectionate. In iste modo,tu pot evider qual etiquetta es responsabile per un stilo.</p>
         <p xml:lang="it">Questi tag riacquisteranno le loro dimensioni normali in base alla posizione del cursore o al testo selezionato. In questo modo, potrai vedere quale tag è responsabile di uno stile.</p>
         <p xml:lang="ka">ის ჭდეები თავიანთ ზომას კურსორის მდებარეობის/მონიშნული ტექსტის მიხედვით დაიბრუნებენ. ამგვარად თქვენ საშუალება გექნებათ, დაინახოთ, რომელი ჭდეა პასუხისმგებელი სტილზე.</p>
+        <p xml:lang="lv">Atkarībā no kursora pozīcijas/atlasītā teksta šīs birkas atgūst parasto izmēru. Tā var redzēt, kura birka nosaka stilu.</p>
         <p xml:lang="nl">Die tags krijgen hun normale grootte terug op basis van de cursorpositie/geselecteerde tekst. Zo kunt u zien welke tag verantwoordelijk is voor een bepaalde stijl.</p>
         <p xml:lang="pt-BR">Essas tags recuperarão seus tamanhos normais com base na posição do cursor/texto selecionado. Dessa forma, você poderá ver qual tag é responsável por um estilo.</p>
         <p xml:lang="ru">Эти теги возвращаются к обычному размеру в зависимости от позиции курсора или выделенного текста. Так можно увидеть, какой тег отвечает за оформление.</p>
@@ -1529,6 +1592,7 @@
         <p xml:lang="it">KleverNotes, l'applicazione Markdown di KDE per la gestione e la presa di appunti che utilizza Kirigami, è pronta per la sua prima versione!</p>
         <p xml:lang="ka">KleverNotes წარმოადგენს KDE-ის Markdown-ის შენიშვნების ჩაწერისა და მართვის აპლიკაციას, რომელიც Kirigami-ის იყენებს. ის მზადაა პირველი ვერსიისთვის!</p>
         <p xml:lang="ko">KDE의 마크다운 메모 작성 및 관리 앱인 KleverNotes의 첫 번째 릴리스가 준비되었습니다!</p>
+        <p xml:lang="lv">KleverNotes — KDE Markdown piezīmju veidošanas un pārvaldības lietotne, kas lieto Kirigami, — ir gatava pirmajam laidienam!</p>
         <p xml:lang="nl">KleverNotes, de toepassing voor het maken en beheren van notities in Markdown van KDE met gebruik van Kirigami is gereed voor de eerste uitgave!</p>
         <p xml:lang="pt-BR">O KleverNotes, aplicativo de anotações e gerenciamento em Markdown do KDE que utiliza Kirigami, está pronto para seu primeiro lançamento!</p>
         <p xml:lang="ru">KleverNotes — приложение KDE для создания заметок в формате Markdown и управления ими на основе Kirigami — готово к первому выпуску!</p>
@@ -1555,6 +1619,7 @@
         <p xml:lang="ia">KleverNote te permitte crear e vider preliminarmente un nota de Markdown durante que te da le libertate de personalisar le vista preliminar ex le preferentias o per usar un thema de CSS. Tu pote organisar tu notas comocunque tu vole con un combination de categorias e gruppos, le qual essera directemente reflectite sur tu systema in le hierarchia de tu dossieres de immagazinage de  KleverNotes. Simplemente selige tu location de immagazinage e tu es preste a scriber!</p>
         <p xml:lang="it">KleverNotes ti consente di creare e visualizzare in anteprima una nota in Markdown, offrendoti la libertà di personalizzare l'anteprima tramite le impostazioni o utilizzando un tema CSS. Puoi organizzare le tue note come preferisci con una combinazione di categorie e gruppi, che si rifletteranno direttamente sul tuo sistema nella gerarchia delle cartelle di archiviazione di KleverNotes. Basta scegliere la posizione di archiviazione e sei pronto a scrivere!</p>
         <p xml:lang="ka">KleverNotes საშუალებას გაძლევთ, შექმნათ და გადახედოთ Markdown-ის შენიშვნას იმ დროს, როცა გაძლევთ საშუალებას, მოირგოთ მინიატურა პარამეტრებიდან, ან CSS თემით. შეგიძლიათ, დააორგანიზოთ თქვენი შენიშვნები როგორც გნებავთ, ისე კატეგორიებთან და ჯგუფებთან ერთად, რომლებიც პირდაპირ აისახება თქვენს სიტემაში KleverNotes-ის საცავის საქაღალდეების იერარქიაში. უბრალოდ აირჩიეთ თქვენი საცავის მდებარეობა და ჩასაწერად მზად ბრძანდებით!</p>
+        <p xml:lang="lv">KleverNotes ļauj izveidot un priekšskatīt Markdown piezīmi, vienlaikus dodot brīvību pielāgot priekšskatījumu iestatījumos vai ar CSS motīvu. Piezīmes varat kārtot, kā vēlaties, kombinējot kategorijas un grupas, kas tieši atspoguļosies sistēmā KleverNotes krātuves mapju hierarhijā. Vienkārši izvēlieties krātuves vietu, un varat sākt rakstīt!</p>
         <p xml:lang="nl">Met KleverNotes kunt u een Markdown-notitie maken en bekijken, en het voorbeeld volledig naar wens aanpassen via de instellingen of een CSS-thema. U kunt uw notities ordenen zoals u wilt met een combinatie van categorieën en groepen, die direct worden weergegeven in de hiërarchie van uw KleverNotes-opslagmappen. Kies eenvoudig uw opslaglocatie en u kunt meteen beginnen met schrijven!</p>
         <p xml:lang="pt-BR">O KleverNotes permite criar e visualizar notas em Markdown, oferecendo a liberdade de personalizar a pré-visualização nas configurações ou usando um tema CSS. Você pode organizar suas notas como quiser, combinando categorias e grupos, que serão refletidos diretamente na hierarquia das pastas de armazenamento do KleverNotes. Basta escolher o local de armazenamento e você já pode começar a escrever!</p>
         <p xml:lang="ru">KleverNotes позволяет создавать заметки в формате Markdown и просматривать их, а также настраивать предпросмотр в параметрах или с помощью темы CSS. Заметки можно упорядочивать как угодно, комбинируя категории и группы, — это напрямую отразится в системе в иерархии папок хранилища KleverNotes. Достаточно выбрать расположение хранилища — и можно приступать к работе!</p>
@@ -1577,6 +1642,7 @@
         <p xml:lang="ia">Tu pote imprimer tu notas, adder parve schizzos e anque crear cargas specific per cata un de illes, toto ab le application!</p>
         <p xml:lang="it">Puoi stampare i tuoi appunti, aggiungere piccoli schizzi e persino creare attività specifiche per ciascuno di essi, tutto dall'applicazione!</p>
         <p xml:lang="ka">შეგიძლიათ, დაბეჭდოთ თქვენი შენიშვნები, დაამატოთ პატარა ესკიზები და შექმნათ სპეციფიკური ამოცანები თითოეული მათგანისთვის და ყველაფერი ეს აპლიკაციიდან!</p>
+        <p xml:lang="lv">Piezīmes varat drukāt, pievienot tām nelielas skices un pat izveidot katrai savus uzdevumus — tieši lietotnē!</p>
         <p xml:lang="nl">U kunt uw notities afdrukken, kleine schetsen toevoegen en zelfs specifieke taken voor elk ervan aanmaken, allemaal vanuit de toepassing!</p>
         <p xml:lang="pt-BR">Você pode imprimir suas anotações, adicionar pequenos esboços e até mesmo criar tarefas específicas para cada uma delas, tudo a partir do aplicativo!</p>
         <p xml:lang="ru">Заметки можно печатать, добавлять небольшие наброски и даже создавать отдельные задачи для каждой из них — всё это в приложении!</p>
@@ -1602,6 +1668,7 @@
         <p xml:lang="ia">Notas es salveguardate comofiles de Markdown in tu immagazinage de KleverNotes per un facile accesso. Illos supporta le integre specification CommonMark con syntaxe extensive. KleverNotes tamben introduce un parve collection de opt-in “plugins”  per extender characteristicas basic  de markdown, tal como: evidentiar de codice, ligar nota, rapide emoji, etc.</p>
         <p xml:lang="it">Le note vengono salvate come file Markdown nello storage di KleverNotes per un facile accesso. Supportano l'intera specifica CommonMark con una sintassi completa. KleverNotes introduce anche una piccola raccolta di «estensioni» opzionali per estendere le funzionalità di base del markdown, come: evidenziazione del codice, collegamento delle note, emoji rapide, ecc.</p>
         <p xml:lang="ka">შენიშვნების შენახვა Markdown-ის ფაილებად ხდება თქვენი KleverNotes-ის საქაღალდეში იოლი წვდომისთვის. მას აქვს მთელი CommonMark-ის სპეციფიკაციის მხარდაჭერა ექსტენსიური სინტაქსით. KleverNotes ასევე გთავაზობთ "დამატებების" პატარა კოლექციას Makrkdown-ის ფუნქციონალის გასაზრდელად: კოდის გამოკვეთა, შენიშვნასთან დაკავშირება, სწრაფი ემოჯი და ა.შ.</p>
+        <p xml:lang="lv">Piezīmes tiek saglabātas kā Markdown datnes KleverNotes krātuvē, lai tām būtu viegli piekļūt. Tās atbalsta visu CommonMark specifikāciju ar plašu sintaksi. KleverNotes ievieš arī nelielu izvēles „spraudņu“ kolekciju, kas paplašina Markdown pamata iespējas, piemēram, koda izcelšanu, piezīmju saistīšanu, ātrās emocijzīmes u. c.</p>
         <p xml:lang="nl">Notities worden opgeslagen als Markdown-bestanden in uw KleverNotes-opslag, zodat u ze gemakkelijk kunt openen. Ze ondersteunen de volledige CommonMark-specificatie met uitgebreide syntaxis. KleverNotes biedt ook een kleine verzameling optionele "plug-ins" om de basisfuncties van Markdown uit te breiden, zoals: syntaxismarkering, het koppelen van notities, snelle emoji's, enzovoort.</p>
         <p xml:lang="pt-BR">As notas são salvas como arquivos Markdown no seu armazenamento do KleverNotes para facilitar o acesso. Elas são compatíveis com toda a especificação CommonMark, com sintaxe abrangente. O KleverNotes também apresenta uma pequena coleção de "plugins" opcionais para estender os recursos básicos do Markdown, como: realce de sintaxe, links entre notas, emojis rápidos, etc.</p>
         <p xml:lang="ru">Заметки сохраняются в виде файлов Markdown в хранилище KleverNotes для удобного доступа. Они поддерживают всю спецификацию CommonMark с обширным синтаксисом. KleverNotes также предлагает небольшой набор «модулей», подключаемых по желанию, для расширения базовых возможностей Markdown, таких как: подсветка кода, связывание заметок, быстрые эмодзи и т. д.</p>
