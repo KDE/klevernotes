@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: klevernotes\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:05+0000\n"
-"PO-Revision-Date: 2026-12-16 09:52+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -1813,7 +1813,7 @@ msgstr "Piezīmes"
 #: logic/treeview/treeModel.cpp:203
 #, kde-format
 msgid "An error occurred while trying to remove this item."
-msgstr "Mēģinot izņemt šo vienumu, radās kļūda."
+msgstr "Mēģinot noņemt šo vienumu, radās kļūda."
 
 #: logic/treeview/treeModel.cpp:269
 #, kde-format
